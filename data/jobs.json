@@ -1,53 +1,125 @@
 {
-  "updated_at": "2026-11-27T21:17:16.013164+00:00",
+  "updated_at": "2026-11-28T20:01:46.039508+00:00",
   "jobs": [
     {
-      "title": "Strategy & Operations Associate",
-      "company": "BJAK",
-      "location": "China",
-      "url": "https://jobicy.com/jobs/164579-strategy-operations-associate",
+      "title": "Customer Experience - 4th hire, build with AI",
+      "company": "Kovo",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164711-customer-experience-4th-hire-build-with-ai",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T15:11:31+00:00"
+    },
+    {
+      "title": "Clinical Operations Lead (Maternity Cover )",
+      "company": "Alimentiv",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164684-clinical-operations-lead-maternity-cover",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-11-27T16:26:22+00:00"
+      "posted": "2026-11-28T14:41:53+00:00"
+    },
+    {
+      "title": "Clinical Operations Lead (Australia)",
+      "company": "Alimentiv",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/164678-clinical-operations-lead-australia",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T14:41:23+00:00"
+    },
+    {
+      "title": "Operations Associate",
+      "company": "CoinGecko",
+      "location": "Malaysia",
+      "url": "https://jobicy.com/jobs/164674-operations-associate-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T14:40:54+00:00"
+    },
+    {
+      "title": "Customer Success Manager - Nordic Speaker",
+      "company": "Instructure",
+      "location": "Sweden",
+      "url": "https://jobicy.com/jobs/164667-customer-success-manager-nordic-speaker",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T13:14:13+00:00"
+    },
+    {
+      "title": "Customer Success Consultant",
+      "company": "McGraw Hill",
+      "location": "",
+      "url": "https://himalayas.app/companies/mcgraw-hill/jobs/customer-success-consultant?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1795893978"
+    },
+    {
+      "title": "Freelance Email and Chat Customer Support French Speakers",
+      "company": "AetherCore",
+      "location": "",
+      "url": "https://himalayas.app/companies/aethercore/jobs/freelance-email-and-chat-customer-support-french-speakers-3886455542?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1795893823"
+    },
+    {
+      "title": "Croatian-English Speaker Customer Support",
+      "company": "AetherCore",
+      "location": "",
+      "url": "https://himalayas.app/companies/aethercore/jobs/croatian-english-speaker-customer-support?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1795893694"
+    },
+    {
+      "title": "Bilingual Spanish Customer Support Specialist",
+      "company": "Experian",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-11-27T04:40:41+00:00"
     },
     {
       "title": "Customer Success Manager",
-      "company": "UpGuard",
-      "location": "Singapore",
-      "url": "https://jobicy.com/jobs/164576-customer-success-manager-67",
-      "source": "Jobicy",
+      "company": "Wiser Solutions",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-wiser-solutions-1138216",
+      "source": "Remote OK",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-11-27T16:26:17+00:00"
-    },
-    {
-      "title": "Customer Success Manager, LATAM",
-      "company": "AlgoSec",
-      "location": "",
-      "url": "https://himalayas.app/companies/algosec/jobs/customer-success-manager-latam?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "1795810668"
-    },
-    {
-      "title": "E-commerce Operations & Data Analyst",
-      "company": "Pavago",
-      "location": "",
-      "url": "https://himalayas.app/companies/pavago/jobs/e-commerce-operations-data-analyst?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1795810595"
+      "posted": "2026-11-27T04:20:40+00:00"
     },
     {
       "title": "Customer Success Manager",
@@ -72,103 +144,6 @@
       ],
       "salary": "",
       "posted": "2026-11-26T12:40:29+00:00"
-    },
-    {
-      "title": "Client Success Director, West (R-20150)",
-      "company": "Dun & Bradstreet",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-success-director-west-r-20150-dun-bradstreet-1138116",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T09:00:29+00:00"
-    },
-    {
-      "title": "Senior Implementation Consultant - Pharmacovigilance Reporting (Remote)",
-      "company": "Veeva Systems",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-implementation-consultant-pharmacovigilance-reporting-remote-veeva-systems-1138115",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T09:00:28+00:00"
-    },
-    {
-      "title": "Client Success Manager, Chicago/Midwest (R-20152)",
-      "company": "Dun & Bradstreet",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-success-manager-chicago-midwest-r-20152-dun-bradstreet-1138114",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T08:40:33+00:00"
-    },
-    {
-      "title": "Technical Customer Success Manager - xMatters",
-      "company": "Everbridge",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-customer-success-manager-xmatters-everbridge-1138113",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T08:40:30+00:00"
-    },
-    {
-      "title": "Customer Success Engineer",
-      "company": "Ethena",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-ethena-1138112",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T08:21:05+00:00"
-    },
-    {
-      "title": "Sr. Customer Success Manager I",
-      "company": "Lyra Health",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-customer-success-manager-i-lyra-health-1138106",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T07:28:50+00:00"
-    },
-    {
-      "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
-      "company": "GitLab",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-executive-assistant-office-of-the-cro-est-cst-gitlab-1138103",
-      "source": "Remote OK",
-      "families": [
-        "executive"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T00:00:29+00:00"
-    },
-    {
-      "title": "Junior Talent Operations Specialist",
-      "company": "GitLab",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-operations-specialist-gitlab-1138102",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-11-25T00:00:28+00:00"
     }
   ],
   "sources": [
@@ -180,17 +155,17 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 5
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 10
+      "matches": 4
     },
     {
       "source": "Arbeitnow",
