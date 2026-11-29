@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:01:46.039508+00:00",
+  "updated_at": "2026-11-29T01:15:25.086125+00:00",
   "jobs": [
     {
       "title": "Customer Experience - 4th hire, build with AI",
@@ -50,52 +50,16 @@
       "posted": "2026-11-28T14:40:54+00:00"
     },
     {
-      "title": "Customer Success Manager - Nordic Speaker",
-      "company": "Instructure",
-      "location": "Sweden",
-      "url": "https://jobicy.com/jobs/164667-customer-success-manager-nordic-speaker",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T13:14:13+00:00"
-    },
-    {
-      "title": "Customer Success Consultant",
-      "company": "McGraw Hill",
+      "title": "Chief of Staff",
+      "company": "Bjak",
       "location": "",
-      "url": "https://himalayas.app/companies/mcgraw-hill/jobs/customer-success-consultant?utm_source=api",
+      "url": "https://himalayas.app/companies/bjak/jobs/chief-of-staff-9511463685?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "customer"
+        "executive"
       ],
       "salary": "",
-      "posted": "1795893978"
-    },
-    {
-      "title": "Freelance Email and Chat Customer Support French Speakers",
-      "company": "AetherCore",
-      "location": "",
-      "url": "https://himalayas.app/companies/aethercore/jobs/freelance-email-and-chat-customer-support-french-speakers-3886455542?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "1795893823"
-    },
-    {
-      "title": "Croatian-English Speaker Customer Support",
-      "company": "AetherCore",
-      "location": "",
-      "url": "https://himalayas.app/companies/aethercore/jobs/croatian-english-speaker-customer-support?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "1795893694"
+      "posted": "1795914810"
     },
     {
       "title": "Bilingual Spanish Customer Support Specialist",
@@ -155,12 +119,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "source": "Remote OK",
