@@ -1,65 +1,66 @@
 {
-  "updated_at": "2026-11-29T01:15:25.086125+00:00",
+  "updated_at": "2026-11-29T20:30:40.627950+00:00",
   "jobs": [
     {
-      "title": "Customer Experience - 4th hire, build with AI",
-      "company": "Kovo",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/164711-customer-experience-4th-hire-build-with-ai",
+      "title": "Customer Success Manager - EMEA",
+      "company": "AppSamurai",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/164882-customer-success-manager-emea-6",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-11-28T15:11:31+00:00"
+      "posted": "2026-11-29T11:25:09+00:00"
     },
     {
-      "title": "Clinical Operations Lead (Maternity Cover )",
-      "company": "Alimentiv",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/164684-clinical-operations-lead-maternity-cover",
+      "title": "Manager Software Test Automation",
+      "company": "Veracyte",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "ai"
       ],
       "salary": "",
-      "posted": "2026-11-28T14:41:53+00:00"
+      "posted": "2026-11-29T09:48:25+00:00"
     },
     {
-      "title": "Clinical Operations Lead (Australia)",
-      "company": "Alimentiv",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/164678-clinical-operations-lead-australia",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T14:41:23+00:00"
-    },
-    {
-      "title": "Operations Associate",
-      "company": "CoinGecko",
-      "location": "Malaysia",
-      "url": "https://jobicy.com/jobs/164674-operations-associate-2",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T14:40:54+00:00"
-    },
-    {
-      "title": "Chief of Staff",
-      "company": "Bjak",
+      "title": "Manager, Marketing Operations and Analytics",
+      "company": "Per Scholas",
       "location": "",
-      "url": "https://himalayas.app/companies/bjak/jobs/chief-of-staff-9511463685?utm_source=api",
+      "url": "https://himalayas.app/companies/per-scholas/jobs/manager-marketing-operations-and-analytics?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "executive"
+        "operations"
       ],
       "salary": "",
-      "posted": "1795914810"
+      "posted": "1795983824"
+    },
+    {
+      "title": "Senior Research Director, Customer Success",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T04:00:45+00:00"
+    },
+    {
+      "title": "Talent Operations Specialist",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T03:00:48+00:00"
     },
     {
       "title": "Bilingual Spanish Customer Support Specialist",
@@ -108,6 +109,30 @@
       ],
       "salary": "",
       "posted": "2026-11-26T12:40:29+00:00"
+    },
+    {
+      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
+      "company": "Claudius Wurth Agrarberatung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
+      "source": "Arbeitnow",
+      "families": [
+        "business"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "source": "Arbeitnow",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -119,7 +144,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 2
     },
     {
       "source": "Himalayas",
@@ -129,12 +154,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 4
+      "matches": 6
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
