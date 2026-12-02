@@ -1,77 +1,65 @@
 {
-  "updated_at": "2026-12-01T02:02:58.877224+00:00",
+  "updated_at": "2026-12-02T10:53:14.228118+00:00",
   "jobs": [
     {
-      "title": "Customer Success Manager- Apps (m/f/d)",
-      "company": "Kayzen",
-      "location": "LATAM",
-      "url": "https://jobicy.com/jobs/165082-customer-success-manager-apps-m-f-d",
+      "title": "Customer Success Manager (API)",
+      "company": "Vonage",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/165347-customer-success-manager-api",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-11-30T17:14:55+00:00"
+      "posted": "2026-12-02T04:53:17+00:00"
     },
     {
-      "title": "Implementation Manager, Financial Services",
-      "company": "AlphaSense",
+      "title": "Senior Manager, Revenue Operations",
+      "company": "brightwheel",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/165008-implementation-manager-financial-services",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T14:29:55+00:00"
-    },
-    {
-      "title": "Customer Success Engineer, Advisory",
-      "company": "Fieldguide",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/164999-customer-success-engineer-advisory",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T14:29:11+00:00"
-    },
-    {
-      "title": "VP of operations",
-      "company": "Airtm",
-      "location": "Argentina",
-      "url": "https://jobicy.com/jobs/164992-vp-of-operations",
+      "url": "https://jobicy.com/jobs/165346-senior-manager-revenue-operations",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-11-30T13:36:12+00:00"
+      "posted": "2026-12-02T04:53:15+00:00"
     },
     {
-      "title": "B2B Customer Onboarding & Success Specialist",
-      "company": "CookUnity",
-      "location": "LATAM",
-      "url": "https://jobicy.com/jobs/164984-b2b-customer-onboarding-success-specialist",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T13:29:47+00:00"
-    },
-    {
-      "title": "Senior Product Designer - Travel & Hospitality",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334",
+      "title": "Senior Customer Success Manager",
+      "company": "Abnormal",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
       "source": "Remote OK",
       "families": [
-        "hospitality"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-11-29T00:40:38+00:00"
+      "posted": "2026-12-01T09:20:22+00:00"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "company": "Ping Identity",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T00:20:32+00:00"
+    },
+    {
+      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
+      "company": "M3USA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-11-30T02:40:45+00:00"
     },
     {
       "title": "Senior Research Director, Customer Success",
@@ -135,38 +123,13 @@
       "posted": "2026-11-26T12:40:29+00:00"
     },
     {
-      "title": "Founding Implementation & Customer Success Manager (m/f/d)",
-      "company": "Formbricks GmbH",
+      "title": "Praktikant (m/w/d) Human Resources / Personal Remote",
+      "company": "allaboutHRLaw GmbH",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-implementation-customer-success-manager-berlin-6637",
+      "url": "https://www.arbeitnow.com/jobs/companies/allabouthrlaw-gmbh/praktikant-human-resources-personal-remote-berlin-269210",
       "source": "Arbeitnow",
       "families": [
-        "customer",
-        "implementation"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Founding Solutions & Customer Success Engineer (m/f/d)",
-      "company": "Formbricks GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-solutions-customer-success-engineer-berlin-88627",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Werkstudent E-Commerce Operations & Digital Projects (m/w/d) 100 % Homeoffice, flexible Arbeitszeit",
-      "company": "Nutrition-Plus GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
+        "people"
       ],
       "salary": "",
       "posted": ""
@@ -181,7 +144,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 5
+      "matches": 2
     },
     {
       "source": "Himalayas",
@@ -191,12 +154,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 6
+      "matches": 8
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
