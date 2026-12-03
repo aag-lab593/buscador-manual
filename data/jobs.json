@@ -1,29 +1,175 @@
 {
-  "updated_at": "2026-12-02T10:53:14.228118+00:00",
+  "updated_at": "2026-12-03T15:03:37.141055+00:00",
   "jobs": [
     {
-      "title": "Customer Success Manager (API)",
-      "company": "Vonage",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/165347-customer-success-manager-api",
+      "title": "Customer Success Executive",
+      "company": "Ping Identity",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165984-customer-success-executive-3",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-02T04:53:17+00:00"
+      "posted": "2026-12-03T11:16:12+00:00"
     },
     {
-      "title": "Senior Manager, Revenue Operations",
-      "company": "brightwheel",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/165346-senior-manager-revenue-operations",
+      "title": "Customer Success Manager",
+      "company": "1Password",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/165955-customer-success-manager-70",
       "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T10:22:35+00:00"
+    },
+    {
+      "title": "People Operations Partner",
+      "company": "Paddle",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/165951-people-operations-partner-2",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T10:22:25+00:00"
+    },
+    {
+      "title": "Platform Automation and Infrastructure Engineer",
+      "company": "Kairos Power",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165568-platform-automation-and-infrastructure-engineer",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T07:37:15+00:00"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "company": "Pantheon Systems, Inc",
+      "location": "North America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-pantheon-systems-inc-1138458",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T14:40:21+00:00"
+    },
+    {
+      "title": "Senior Revenue Operations Manager - Customer Success",
+      "company": "Pantheon Systems, Inc",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-operations-manager-customer-success-pantheon-systems-inc-1138457",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T14:20:19+00:00"
+    },
+    {
+      "title": "Sr. Manager, Affiliate Operations",
+      "company": "CrossFit",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-affiliate-operations-crossfit-1138456",
+      "source": "Remote OK",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-02T04:53:15+00:00"
+      "posted": "2026-12-02T14:00:21+00:00"
+    },
+    {
+      "title": "Senior Customer Success Manager, Health Plans",
+      "company": "Urrly",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T01:40:43+00:00"
+    },
+    {
+      "title": "Customer Success Manager, Financial Institutions",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T01:20:31+00:00"
+    },
+    {
+      "title": "Customer Experience Specialist",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-specialist-trm-labs-1138433",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T01:00:38+00:00"
+    },
+    {
+      "title": "Software Engineer,  Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T22:40:30+00:00"
+    },
+    {
+      "title": "Engineering Manager,  Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T22:00:32+00:00"
+    },
+    {
+      "title": "Customer Support Specialist (Bilingual/Spanish)",
+      "company": "Super Dispatch",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T20:21:08+00:00"
+    },
+    {
+      "title": "Manager, Customer Success & Retention",
+      "company": "Localize",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-success-retention-localize-1138413",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T19:00:56+00:00"
     },
     {
       "title": "Senior Customer Success Manager",
@@ -87,49 +233,37 @@
       "posted": "2026-11-28T03:00:48+00:00"
     },
     {
-      "title": "Bilingual Spanish Customer Support Specialist",
-      "company": "Experian",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T04:40:41+00:00"
-    },
-    {
-      "title": "Customer Success Manager",
-      "company": "Outmarket AI",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-26T13:00:26+00:00"
-    },
-    {
-      "title": "Support Operations Lead",
-      "company": "Zip",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-11-26T12:40:29+00:00"
-    },
-    {
-      "title": "Praktikant (m/w/d) Human Resources / Personal Remote",
-      "company": "allaboutHRLaw GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/allabouthrlaw-gmbh/praktikant-human-resources-personal-remote-berlin-269210",
+      "title": "Head of Customer Success",
+      "company": "Haut Ai",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-customer-success-204320",
       "source": "Arbeitnow",
       "families": [
-        "people"
+        "customer"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Customer Success Manager (m/w/d) für Tech StartUp gesucht - Remote/Hamburg",
+      "company": "ProviPanda GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-fur-tech-startup-gesucht-remote-hamburg-berlin-295090",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+      "company": "Intetics 2",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
+      "source": "Arbeitnow",
+      "families": [
+        "implementation"
       ],
       "salary": "",
       "posted": ""
@@ -144,7 +278,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 4
     },
     {
       "source": "Himalayas",
@@ -154,12 +288,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 8
+      "matches": 15
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 3
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
