@@ -1,89 +1,65 @@
 {
-  "updated_at": "2026-12-04T10:15:41.881365+00:00",
+  "updated_at": "2026-12-04T20:50:43.766977+00:00",
   "jobs": [
     {
-      "title": "Customer Success Manager II",
-      "company": "Hudl",
-      "location": "South Korea",
-      "url": "https://jobicy.com/jobs/167182-customer-success-manager-ii-5",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T07:03:04+00:00"
-    },
-    {
-      "title": "Director - Data Strategy, Enterprise Reporting and Implementation",
-      "company": "CrossCountry Consulting",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/166969-director-data-strategy-enterprise-reporting-and-implementation",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T05:35:35+00:00"
-    },
-    {
-      "title": "Personal Injury Legal Operations Assistant - Georgia",
-      "company": "Finch",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/166966-personal-injury-legal-operations-assistant-georgia",
+      "title": "[Web3] Junior Operations Support Associate (Mandarin-speaking)",
+      "company": "BTSE",
+      "location": "Malaysia",
+      "url": "https://jobicy.com/jobs/167468-web3-junior-operations-support-associate-mandarin-speaking",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-04T05:35:11+00:00"
+      "posted": "2026-12-04T15:41:23+00:00"
     },
     {
-      "title": "Senior Customer Experience Manager, Enteprise",
-      "company": "Bennie",
+      "title": "VP of Operations",
+      "company": "Teamshares",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/166959-senior-customer-experience-manager-enteprise",
+      "url": "https://jobicy.com/jobs/167447-vp-of-operations-2",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-04T05:34:57+00:00"
+      "posted": "2026-12-04T12:58:01+00:00"
     },
     {
-      "title": "Military Operations Expert – South Korea",
+      "title": "Senior Financial Operations Analyst",
+      "company": "Filigran",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/167421-senior-financial-operations-analyst",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T10:31:46+00:00"
+    },
+    {
+      "title": "Military Operations Expert – UK",
       "company": "micro1",
       "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-south-korea?utm_source=api",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-uk?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1796306417"
+      "posted": "1796389211"
     },
     {
-      "title": "AI Automation Coordinator (Mexico)",
-      "company": "FloWater",
+      "title": "Military Operations Expert – EU",
+      "company": "micro1",
       "location": "",
-      "url": "https://himalayas.app/companies/flowater/jobs/ai-automation-coordinator-mexico?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "1796372721"
-    },
-    {
-      "title": "Senior Data Platform Operations Administrator",
-      "company": "Leidos",
-      "location": "",
-      "url": "https://himalayas.app/companies/leidos/jobs/senior-data-platform-operations-administrator?utm_source=api",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-eu?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1796372704"
+      "posted": "1796389210"
     },
     {
       "title": "Partnerships Operations Associate",
@@ -96,18 +72,6 @@
       ],
       "salary": "",
       "posted": "2026-12-03T08:40:06+00:00"
-    },
-    {
-      "title": "Food Operations Analyst",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T00:20:20+00:00"
     },
     {
       "title": "Senior Vice President, Client Success & Implementation",
@@ -292,38 +256,26 @@
       "posted": "2026-12-01T00:20:32+00:00"
     },
     {
-      "title": "Werkstudent (m/w/d) Customer Success - B2B Recruiting",
-      "company": "ProviPanda GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/werkstudent-customer-success-b2b-recruiting-berlin-25873",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "GTM Enablement - Onboarding & Operations",
-      "company": "ElevenLabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
+      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
+      "company": "teccle group GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-418702",
       "source": "Arbeitnow",
       "families": [
         "operations",
-        "implementation"
+        "people"
       ],
       "salary": "",
       "posted": ""
     },
     {
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
+      "title": "Founding Customer Success Manager (m/w/d), Retention & Growth",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/founding-customer-success-manager-retention-growth-berlin-190287",
       "source": "Arbeitnow",
       "families": [
-        "ai"
+        "customer"
       ],
       "salary": "",
       "posted": ""
@@ -333,18 +285,6 @@
       "company": "Intetics 2",
       "location": "France",
       "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-      "source": "Arbeitnow",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-      "company": "Intetics 2",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
       "source": "Arbeitnow",
       "families": [
         "implementation"
@@ -362,22 +302,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 17
+      "matches": 16
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 5
+      "matches": 3
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
