@@ -1,54 +1,150 @@
 {
-  "updated_at": "2026-12-03T15:03:37.141055+00:00",
+  "updated_at": "2026-12-04T10:15:41.881365+00:00",
   "jobs": [
     {
-      "title": "Customer Success Executive",
-      "company": "Ping Identity",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/165984-customer-success-executive-3",
+      "title": "Customer Success Manager II",
+      "company": "Hudl",
+      "location": "South Korea",
+      "url": "https://jobicy.com/jobs/167182-customer-success-manager-ii-5",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-03T11:16:12+00:00"
+      "posted": "2026-12-04T07:03:04+00:00"
     },
     {
-      "title": "Customer Success Manager",
-      "company": "1Password",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/165955-customer-success-manager-70",
+      "title": "Director - Data Strategy, Enterprise Reporting and Implementation",
+      "company": "CrossCountry Consulting",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/166969-director-data-strategy-enterprise-reporting-and-implementation",
+      "source": "Jobicy",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T05:35:35+00:00"
+    },
+    {
+      "title": "Personal Injury Legal Operations Assistant - Georgia",
+      "company": "Finch",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/166966-personal-injury-legal-operations-assistant-georgia",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T05:35:11+00:00"
+    },
+    {
+      "title": "Senior Customer Experience Manager, Enteprise",
+      "company": "Bennie",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/166959-senior-customer-experience-manager-enteprise",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-03T10:22:35+00:00"
+      "posted": "2026-12-04T05:34:57+00:00"
     },
     {
-      "title": "People Operations Partner",
-      "company": "Paddle",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/165951-people-operations-partner-2",
-      "source": "Jobicy",
+      "title": "Military Operations Expert – South Korea",
+      "company": "micro1",
+      "location": "",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-south-korea?utm_source=api",
+      "source": "Himalayas",
       "families": [
-        "operations",
-        "people"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-03T10:22:25+00:00"
+      "posted": "1796306417"
     },
     {
-      "title": "Platform Automation and Infrastructure Engineer",
-      "company": "Kairos Power",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/165568-platform-automation-and-infrastructure-engineer",
-      "source": "Jobicy",
+      "title": "AI Automation Coordinator (Mexico)",
+      "company": "FloWater",
+      "location": "",
+      "url": "https://himalayas.app/companies/flowater/jobs/ai-automation-coordinator-mexico?utm_source=api",
+      "source": "Himalayas",
       "families": [
         "ai"
       ],
       "salary": "",
-      "posted": "2026-12-03T07:37:15+00:00"
+      "posted": "1796372721"
+    },
+    {
+      "title": "Senior Data Platform Operations Administrator",
+      "company": "Leidos",
+      "location": "",
+      "url": "https://himalayas.app/companies/leidos/jobs/senior-data-platform-operations-administrator?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1796372704"
+    },
+    {
+      "title": "Partnerships Operations Associate",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T08:40:06+00:00"
+    },
+    {
+      "title": "Food Operations Analyst",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T00:20:20+00:00"
+    },
+    {
+      "title": "Senior Vice President, Client Success & Implementation",
+      "company": "PeopleGrove",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
+      "source": "Remote OK",
+      "families": [
+        "customer",
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T00:00:30+00:00"
+    },
+    {
+      "title": "Customer Success Manager, Israel",
+      "company": "TRM Labs",
+      "location": "EMEA",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T18:20:21+00:00"
+    },
+    {
+      "title": "Customer Success Engineer, Northeast",
+      "company": "Cribl",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-02T15:40:18+00:00"
     },
     {
       "title": "Senior Customer Success Manager",
@@ -196,47 +292,10 @@
       "posted": "2026-12-01T00:20:32+00:00"
     },
     {
-      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
-      "company": "M3USA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T02:40:45+00:00"
-    },
-    {
-      "title": "Senior Research Director, Customer Success",
-      "company": "NielsenIQ",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T04:00:45+00:00"
-    },
-    {
-      "title": "Talent Operations Specialist",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T03:00:48+00:00"
-    },
-    {
-      "title": "Head of Customer Success",
-      "company": "Haut Ai",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-customer-success-204320",
+      "title": "Werkstudent (m/w/d) Customer Success - B2B Recruiting",
+      "company": "ProviPanda GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/werkstudent-customer-success-b2b-recruiting-berlin-25873",
       "source": "Arbeitnow",
       "families": [
         "customer"
@@ -245,13 +304,38 @@
       "posted": ""
     },
     {
-      "title": "Customer Success Manager (m/w/d) für Tech StartUp gesucht - Remote/Hamburg",
-      "company": "ProviPanda GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-fur-tech-startup-gesucht-remote-hamburg-berlin-295090",
+      "title": "GTM Enablement - Onboarding & Operations",
+      "company": "ElevenLabs",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
       "source": "Arbeitnow",
       "families": [
-        "customer"
+        "operations",
+        "implementation"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
+      "source": "Arbeitnow",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+      "company": "Intetics 2",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
+      "source": "Arbeitnow",
+      "families": [
+        "implementation"
       ],
       "salary": "",
       "posted": ""
@@ -283,17 +367,17 @@
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 0
+      "matches": 3
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 15
+      "matches": 17
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 3
+      "matches": 5
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
