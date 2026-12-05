@@ -1,65 +1,77 @@
 {
-  "updated_at": "2026-12-04T20:50:43.766977+00:00",
+  "updated_at": "2026-12-05T20:29:16.647204+00:00",
   "jobs": [
     {
-      "title": "[Web3] Junior Operations Support Associate (Mandarin-speaking)",
-      "company": "BTSE",
-      "location": "Malaysia",
-      "url": "https://jobicy.com/jobs/167468-web3-junior-operations-support-associate-mandarin-speaking",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T15:41:23+00:00"
-    },
-    {
-      "title": "VP of Operations",
-      "company": "Teamshares",
+      "title": "Customer Success Manager",
+      "company": "Salesloft",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/167447-vp-of-operations-2",
+      "url": "https://jobicy.com/jobs/167557-customer-success-manager-73",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T12:46:22+00:00"
+    },
+    {
+      "title": "Operations Specialist",
+      "company": "Amplemarket",
+      "location": "Portugal",
+      "url": "https://jobicy.com/jobs/167532-operations-specialist-2",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-04T12:58:01+00:00"
+      "posted": "2026-12-05T10:55:19+00:00"
     },
     {
-      "title": "Senior Financial Operations Analyst",
-      "company": "Filigran",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167421-senior-financial-operations-analyst",
+      "title": "IT Operations Analyst",
+      "company": "UpGuard",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/167526-it-operations-analyst-2",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-04T10:31:46+00:00"
+      "posted": "2026-12-05T10:54:35+00:00"
     },
     {
-      "title": "Military Operations Expert – UK",
-      "company": "micro1",
+      "title": "Executive Assistant to a Real Estate Investor - Business Support",
+      "company": "FreedUp",
       "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-uk?utm_source=api",
+      "url": "https://himalayas.app/companies/freedup/jobs/executive-assistant-to-a-real-estate-investor-business-support?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "operations"
+        "executive"
       ],
       "salary": "",
-      "posted": "1796389211"
+      "posted": "1796490379"
     },
     {
-      "title": "Military Operations Expert – EU",
-      "company": "micro1",
-      "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-eu?utm_source=api",
-      "source": "Himalayas",
+      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "company": "Rubrik Job Board",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "source": "Remote OK",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1796389210"
+      "posted": "2026-12-04T04:00:11+00:00"
+    },
+    {
+      "title": "Director, Outbound Operations & Growth Development",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:00:07+00:00"
     },
     {
       "title": "Partnerships Operations Associate",
@@ -146,151 +158,6 @@
       ],
       "salary": "",
       "posted": "2026-12-02T14:00:21+00:00"
-    },
-    {
-      "title": "Senior Customer Success Manager, Health Plans",
-      "company": "Urrly",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T01:40:43+00:00"
-    },
-    {
-      "title": "Customer Success Manager, Financial Institutions",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T01:20:31+00:00"
-    },
-    {
-      "title": "Customer Experience Specialist",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-specialist-trm-labs-1138433",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T01:00:38+00:00"
-    },
-    {
-      "title": "Software Engineer,  Financial Operations Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T22:40:30+00:00"
-    },
-    {
-      "title": "Engineering Manager,  Financial Operations Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T22:00:32+00:00"
-    },
-    {
-      "title": "Customer Support Specialist (Bilingual/Spanish)",
-      "company": "Super Dispatch",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T20:21:08+00:00"
-    },
-    {
-      "title": "Manager, Customer Success & Retention",
-      "company": "Localize",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-success-retention-localize-1138413",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T19:00:56+00:00"
-    },
-    {
-      "title": "Senior Customer Success Manager",
-      "company": "Abnormal",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T09:20:22+00:00"
-    },
-    {
-      "title": "Senior Customer Success Manager",
-      "company": "Ping Identity",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-01T00:20:32+00:00"
-    },
-    {
-      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
-      "company": "teccle group GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-418702",
-      "source": "Arbeitnow",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Founding Customer Success Manager (m/w/d), Retention & Growth",
-      "company": "MAIA",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/founding-customer-success-manager-retention-growth-berlin-190287",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-      "company": "Intetics 2",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-      "source": "Arbeitnow",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -307,17 +174,17 @@
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 16
+      "matches": 9
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 3
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
