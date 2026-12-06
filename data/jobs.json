@@ -1,53 +1,150 @@
 {
-  "updated_at": "2026-12-05T20:29:16.647204+00:00",
+  "updated_at": "2026-12-06T20:31:05.976169+00:00",
   "jobs": [
     {
-      "title": "Customer Success Manager",
-      "company": "Salesloft",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167557-customer-success-manager-73",
+      "title": "Customer Success Manager (Europe)",
+      "company": "Valdera",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-05T12:46:22+00:00"
+      "posted": "2026-12-06T15:01:46+00:00"
     },
     {
-      "title": "Operations Specialist",
-      "company": "Amplemarket",
-      "location": "Portugal",
-      "url": "https://jobicy.com/jobs/167532-operations-specialist-2",
+      "title": "Senior Customer Success Manager with German",
+      "company": "Appfire",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-05T10:55:19+00:00"
+      "posted": "2026-12-06T08:43:51+00:00"
     },
     {
-      "title": "IT Operations Analyst",
-      "company": "UpGuard",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/167526-it-operations-analyst-2",
+      "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
+      "company": "JumpCloud",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-05T10:54:35+00:00"
+      "posted": "2026-12-06T08:35:02+00:00"
     },
     {
-      "title": "Executive Assistant to a Real Estate Investor - Business Support",
-      "company": "FreedUp",
-      "location": "",
-      "url": "https://himalayas.app/companies/freedup/jobs/executive-assistant-to-a-real-estate-investor-business-support?utm_source=api",
-      "source": "Himalayas",
+      "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T08:34:38+00:00"
+    },
+    {
+      "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
+      "company": "Harvey",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T08:34:36+00:00"
+    },
+    {
+      "title": "Chief of Staff, Office of the CTO - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
+      "source": "Jobicy",
       "families": [
         "executive"
       ],
       "salary": "",
-      "posted": "1796490379"
+      "posted": "2026-12-06T08:34:32+00:00"
+    },
+    {
+      "title": "(fluent English & Polish) Customer Support Consultant",
+      "company": "SupportYourApp",
+      "location": "",
+      "url": "https://himalayas.app/companies/supportyourapp/jobs/fluent-english-polish-customer-support-consultant?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1796576763"
+    },
+    {
+      "title": "Director, Strategy & Operations",
+      "company": "Urrly",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T15:20:04+00:00"
+    },
+    {
+      "title": "Technology Operations Specialist",
+      "company": "How to Manage a Small Law Firm",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T15:00:04+00:00"
+    },
+    {
+      "title": "SaaS Onboarding Coordinator, North America",
+      "company": "Machinio",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T13:20:04+00:00"
+    },
+    {
+      "title": "Talent Operations",
+      "company": "ONE",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T06:20:02+00:00"
+    },
+    {
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "company": "ÅURA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-05T04:00:14+00:00"
     },
     {
       "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
@@ -86,78 +183,16 @@
       "posted": "2026-12-03T08:40:06+00:00"
     },
     {
-      "title": "Senior Vice President, Client Success & Implementation",
-      "company": "PeopleGrove",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
-      "source": "Remote OK",
-      "families": [
-        "customer",
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T00:00:30+00:00"
-    },
-    {
-      "title": "Customer Success Manager, Israel",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
-      "source": "Remote OK",
+      "title": "Customer Success Manager (m/w/d) - 100% Remote",
+      "company": "ProviPanda GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-100-remote-berlin-441906",
+      "source": "Arbeitnow",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-02T18:20:21+00:00"
-    },
-    {
-      "title": "Customer Success Engineer, Northeast",
-      "company": "Cribl",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T15:40:18+00:00"
-    },
-    {
-      "title": "Senior Customer Success Manager",
-      "company": "Pantheon Systems, Inc",
-      "location": "North America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-pantheon-systems-inc-1138458",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T14:40:21+00:00"
-    },
-    {
-      "title": "Senior Revenue Operations Manager - Customer Success",
-      "company": "Pantheon Systems, Inc",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-operations-manager-customer-success-pantheon-systems-inc-1138457",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T14:20:19+00:00"
-    },
-    {
-      "title": "Sr. Manager, Affiliate Operations",
-      "company": "CrossFit",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-affiliate-operations-crossfit-1138456",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-02T14:00:21+00:00"
+      "posted": ""
     }
   ],
   "sources": [
@@ -169,7 +204,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 3
+      "matches": 6
     },
     {
       "source": "Himalayas",
@@ -179,12 +214,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 9
+      "matches": 8
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
