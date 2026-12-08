@@ -1,89 +1,113 @@
 {
-  "updated_at": "2026-12-06T20:31:05.976169+00:00",
+  "updated_at": "2026-12-08T01:59:35.519510+00:00",
   "jobs": [
     {
-      "title": "Customer Success Manager (Europe)",
-      "company": "Valdera",
-      "location": "Europe",
-      "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
+      "title": "Director of Revenue Operations",
+      "company": "Smartling",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-06T15:01:46+00:00"
+      "posted": "2026-12-07T16:05:33+00:00"
     },
     {
-      "title": "Senior Customer Success Manager with German",
-      "company": "Appfire",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
+      "title": "Revenue Operations Manager",
+      "company": "Influ2",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-06T08:43:51+00:00"
+      "posted": "2026-12-07T16:05:29+00:00"
     },
     {
-      "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
-      "company": "JumpCloud",
+      "title": "Product Operations Analyst - Digital Health",
+      "company": "Evio Pharmacy Solutions",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/167928-product-operations-analyst-digital-health",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T13:47:22+00:00"
+    },
+    {
+      "title": "Financial Operations: Senior Collections Specialist",
+      "company": "Loadsmart",
       "location": "Brazil",
-      "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil",
+      "url": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-06T08:35:02+00:00"
+      "posted": "2026-12-07T12:31:51+00:00"
     },
     {
-      "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T08:34:38+00:00"
-    },
-    {
-      "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
-      "company": "Harvey",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T08:34:36+00:00"
-    },
-    {
-      "title": "Chief of Staff, Office of the CTO - Mexico",
-      "company": "JumpCloud",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
-      "source": "Jobicy",
-      "families": [
-        "executive"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T08:34:32+00:00"
-    },
-    {
-      "title": "(fluent English & Polish) Customer Support Consultant",
-      "company": "SupportYourApp",
+      "title": "Military Operations Expert – EU",
+      "company": "micro1",
       "location": "",
-      "url": "https://himalayas.app/companies/supportyourapp/jobs/fluent-english-polish-customer-support-consultant?utm_source=api",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-eu?utm_source=api",
       "source": "Himalayas",
       "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1796648406"
+    },
+    {
+      "title": "Military Operations Expert – South Korea",
+      "company": "micro1",
+      "location": "",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-south-korea?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1796648406"
+    },
+    {
+      "title": "Specialist, Customer Experience",
+      "company": "Zocdoc",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+      "source": "Remote OK",
+      "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1796576763"
+      "posted": "2026-12-07T01:40:10+00:00"
+    },
+    {
+      "title": "Implementation Engineer - Contract",
+      "company": "Intermedia",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T12:40:08+00:00"
+    },
+    {
+      "title": "Director, Credit Service Operations",
+      "company": "Altisource",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T07:40:04+00:00"
     },
     {
       "title": "Director, Strategy & Operations",
@@ -159,37 +183,13 @@
       "posted": "2026-12-04T04:00:11+00:00"
     },
     {
-      "title": "Director, Outbound Operations & Growth Development",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:00:07+00:00"
-    },
-    {
-      "title": "Partnerships Operations Associate",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T08:40:06+00:00"
-    },
-    {
-      "title": "Customer Success Manager (m/w/d) - 100% Remote",
-      "company": "ProviPanda GmbH",
+      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+      "company": "Millibar Technologies",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-100-remote-berlin-441906",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
       "source": "Arbeitnow",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
       "posted": ""
@@ -204,17 +204,17 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 6
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 8
+      "matches": 9
     },
     {
       "source": "Arbeitnow",
