@@ -1,77 +1,65 @@
 {
-  "updated_at": "2026-12-08T01:59:35.519510+00:00",
+  "updated_at": "2026-12-08T23:33:20.065421+00:00",
   "jobs": [
     {
-      "title": "Director of Revenue Operations",
-      "company": "Smartling",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
+      "title": "Principal Support Operations Analyst",
+      "company": "Paddle",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/168114-principal-support-operations-analyst",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-07T16:05:33+00:00"
+      "posted": "2026-12-08T18:57:01+00:00"
     },
     {
-      "title": "Revenue Operations Manager",
-      "company": "Influ2",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T16:05:29+00:00"
-    },
-    {
-      "title": "Product Operations Analyst - Digital Health",
-      "company": "Evio Pharmacy Solutions",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/167928-product-operations-analyst-digital-health",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T13:47:22+00:00"
-    },
-    {
-      "title": "Financial Operations: Senior Collections Specialist",
-      "company": "Loadsmart",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T12:31:51+00:00"
-    },
-    {
-      "title": "Military Operations Expert – EU",
+      "title": "Military Operations Expert – UK",
       "company": "micro1",
       "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-eu?utm_source=api",
+      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-uk?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1796648406"
+      "posted": "1796734808"
     },
     {
-      "title": "Military Operations Expert – South Korea",
-      "company": "micro1",
-      "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-south-korea?utm_source=api",
-      "source": "Himalayas",
+      "title": "Customer Success Manager",
+      "company": "Esendex",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+      "source": "Remote OK",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "1796648406"
+      "posted": "2026-12-07T18:20:10+00:00"
+    },
+    {
+      "title": "Customer Success Manager, Strategic Accounts",
+      "company": "ECP",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T18:00:12+00:00"
+    },
+    {
+      "title": "Implementation Specialist",
+      "company": "BusRight",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T17:00:59+00:00"
     },
     {
       "title": "Specialist, Customer Experience",
@@ -171,25 +159,14 @@
       "posted": "2026-12-05T04:00:14+00:00"
     },
     {
-      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
-      "company": "Rubrik Job Board",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T04:00:11+00:00"
-    },
-    {
-      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
-      "company": "Millibar Technologies",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "title": "AI Operations Monitor – Digital Operations & Incident Response",
+      "company": "Lightly AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
       "source": "Arbeitnow",
       "families": [
-        "operations"
+        "operations",
+        "ai"
       ],
       "salary": "",
       "posted": ""
@@ -204,17 +181,17 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 1
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 9
+      "matches": 11
     },
     {
       "source": "Arbeitnow",
