@@ -1,29 +1,41 @@
 {
-  "updated_at": "2026-12-08T23:33:20.065421+00:00",
+  "updated_at": "2026-12-10T03:00:32.557855+00:00",
   "jobs": [
     {
-      "title": "Principal Support Operations Analyst",
-      "company": "Paddle",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/168114-principal-support-operations-analyst",
+      "title": "Client Success Lead",
+      "company": "livingHR",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168224-client-success-lead",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-08T18:57:01+00:00"
+      "posted": "2026-12-09T12:07:42+00:00"
     },
     {
-      "title": "Military Operations Expert – UK",
-      "company": "micro1",
-      "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/military-operations-expert-uk?utm_source=api",
-      "source": "Himalayas",
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "source": "Remote OK",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1796734808"
+      "posted": "2026-12-08T14:20:13+00:00"
+    },
+    {
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "company": "Ensono",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T03:20:13+00:00"
     },
     {
       "title": "Customer Success Manager",
@@ -98,75 +110,25 @@
       "posted": "2026-12-06T07:40:04+00:00"
     },
     {
-      "title": "Director, Strategy & Operations",
-      "company": "Urrly",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T15:20:04+00:00"
-    },
-    {
-      "title": "Technology Operations Specialist",
-      "company": "How to Manage a Small Law Firm",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T15:00:04+00:00"
-    },
-    {
-      "title": "SaaS Onboarding Coordinator, North America",
-      "company": "Machinio",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T13:20:04+00:00"
-    },
-    {
-      "title": "Talent Operations",
-      "company": "ONE",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T06:20:02+00:00"
-    },
-    {
-      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
-      "company": "ÅURA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T04:00:14+00:00"
-    },
-    {
-      "title": "AI Operations Monitor – Digital Operations & Incident Response",
-      "company": "Lightly AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
+      "company": "Hrmony GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
       "source": "Arbeitnow",
       "families": [
-        "operations",
-        "ai"
+        "operations"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Customer Success Manager (AI Deployments)",
+      "company": "Logistica OS",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/logistica-os/customer-success-manager-ai-deployments-berlin-122401",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
       ],
       "salary": "",
       "posted": ""
@@ -186,17 +148,17 @@
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 11
+      "matches": 8
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
