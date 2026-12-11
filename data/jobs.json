@@ -1,17 +1,89 @@
 {
-  "updated_at": "2026-12-10T03:00:32.557855+00:00",
+  "updated_at": "2026-12-11T05:52:07.524672+00:00",
   "jobs": [
     {
-      "title": "Client Success Lead",
-      "company": "livingHR",
+      "title": "Senior Global Human Resources Specialist - UK",
+      "company": "Distro",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/168388-senior-global-human-resources-specialist-uk",
+      "source": "Jobicy",
+      "families": [
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-10T15:59:03+00:00"
+    },
+    {
+      "title": "Senior Global Human Resources Specialist - Spain",
+      "company": "Distro",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/168371-senior-global-human-resources-specialist-spain",
+      "source": "Jobicy",
+      "families": [
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-10T12:49:37+00:00"
+    },
+    {
+      "title": "Senior Global Human Resources Specialist - Poland",
+      "company": "Distro",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/168367-senior-global-human-resources-specialist-poland",
+      "source": "Jobicy",
+      "families": [
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-10T12:48:49+00:00"
+    },
+    {
+      "title": "Director of Security Operations & Detection Engineering, RFA",
+      "company": "TITAN",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/168224-client-success-lead",
+      "url": "https://jobicy.com/jobs/168354-director-of-security-operations-detection-engineering-rfa",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-10T12:41:38+00:00"
+    },
+    {
+      "title": "Sr. Payer Customer Success Manager",
+      "company": "PointClickCare",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168348-sr-payer-customer-success-manager",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-09T12:07:42+00:00"
+      "posted": "2026-12-10T12:41:22+00:00"
+    },
+    {
+      "title": "Chief of Staff - Political Data 1",
+      "company": "WeVote",
+      "location": "",
+      "url": "https://himalayas.app/companies/wevote/jobs/chief-of-staff-political-data-1?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "executive"
+      ],
+      "salary": "",
+      "posted": "1796964788"
+    },
+    {
+      "title": "Core Systems Automation Engineer",
+      "company": "Intermedia",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-09T05:00:18+00:00"
     },
     {
       "title": "Content Operations - Audiobooks",
@@ -72,66 +144,6 @@
       ],
       "salary": "",
       "posted": "2026-12-07T17:00:59+00:00"
-    },
-    {
-      "title": "Specialist, Customer Experience",
-      "company": "Zocdoc",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T01:40:10+00:00"
-    },
-    {
-      "title": "Implementation Engineer - Contract",
-      "company": "Intermedia",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T12:40:08+00:00"
-    },
-    {
-      "title": "Director, Credit Service Operations",
-      "company": "Altisource",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T07:40:04+00:00"
-    },
-    {
-      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
-      "company": "Hrmony GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Customer Success Manager (AI Deployments)",
-      "company": "Logistica OS",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/logistica-os/customer-success-manager-ai-deployments-berlin-122401",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -143,22 +155,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 5
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 8
+      "matches": 6
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 2
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
