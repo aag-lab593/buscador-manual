@@ -1,77 +1,151 @@
 {
-  "updated_at": "2026-12-11T05:52:07.524672+00:00",
+  "updated_at": "2026-12-12T05:53:13.454395+00:00",
   "jobs": [
     {
-      "title": "Senior Global Human Resources Specialist - UK",
-      "company": "Distro",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/168388-senior-global-human-resources-specialist-uk",
+      "title": "Senior Software Engineer, Internal Tools & AI Automation",
+      "company": "TRM Labs",
+      "location": "Brazil,  Canada,  USA",
+      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
       "source": "Jobicy",
       "families": [
-        "people"
+        "ai"
       ],
       "salary": "",
-      "posted": "2026-12-10T15:59:03+00:00"
+      "posted": "2026-12-11T13:37:01+00:00"
     },
     {
-      "title": "Senior Global Human Resources Specialist - Spain",
-      "company": "Distro",
-      "location": "Spain",
-      "url": "https://jobicy.com/jobs/168371-senior-global-human-resources-specialist-spain",
-      "source": "Jobicy",
-      "families": [
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-10T12:49:37+00:00"
-    },
-    {
-      "title": "Senior Global Human Resources Specialist - Poland",
-      "company": "Distro",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/168367-senior-global-human-resources-specialist-poland",
-      "source": "Jobicy",
-      "families": [
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-10T12:48:49+00:00"
-    },
-    {
-      "title": "Director of Security Operations & Detection Engineering, RFA",
-      "company": "TITAN",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168354-director-of-security-operations-detection-engineering-rfa",
+      "title": "Security Operations Analyst",
+      "company": "Huntress",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/168525-security-operations-analyst-3",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-10T12:41:38+00:00"
+      "posted": "2026-12-11T13:36:39+00:00"
     },
     {
-      "title": "Sr. Payer Customer Success Manager",
-      "company": "PointClickCare",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168348-sr-payer-customer-success-manager",
+      "title": "Customer Success Manager, Public Sector (German Speaking)",
+      "company": "TRM Labs",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-10T12:41:22+00:00"
+      "posted": "2026-12-11T13:36:31+00:00"
     },
     {
-      "title": "Chief of Staff - Political Data 1",
-      "company": "WeVote",
-      "location": "",
-      "url": "https://himalayas.app/companies/wevote/jobs/chief-of-staff-political-data-1?utm_source=api",
-      "source": "Himalayas",
+      "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
+      "company": "Panopto",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
+      "source": "Jobicy",
       "families": [
-        "executive"
+        "customer"
       ],
       "salary": "",
-      "posted": "1796964788"
+      "posted": "2026-12-11T13:36:24+00:00"
+    },
+    {
+      "title": "Client Success Manager",
+      "company": "Rithum",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168515-client-success-manager-8",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T13:21:11+00:00"
+    },
+    {
+      "title": "Client Operations Associate",
+      "company": "Rithum",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168511-client-operations-associate",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T13:21:03+00:00"
+    },
+    {
+      "title": "Legal Operations Specialist",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T12:45:43+00:00"
+    },
+    {
+      "title": "Content Operations - Audiobooks",
+      "company": "Elevenlabs",
+      "location": "Brazil,  Canada,  Spain,  UK,  USA",
+      "url": "https://jobicy.com/jobs/168491-content-operations-audiobooks",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T12:36:56+00:00"
+    },
+    {
+      "title": "Learner, People Operations",
+      "company": "Chomps",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168479-learner-people-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T09:38:10+00:00"
+    },
+    {
+      "title": "Legal Expert (Legal Operations & Support)",
+      "company": "micro1",
+      "location": "",
+      "url": "https://himalayas.app/companies/micro1/jobs/legal-expert-legal-operations-support?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1796994010"
+    },
+    {
+      "title": "Operations Lead",
+      "company": "Clera",
+      "location": "",
+      "url": "https://himalayas.app/companies/clera/jobs/operations-lead?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1797043606"
+    },
+    {
+      "title": "Business Operations & Admin Coordinator",
+      "company": "D2B",
+      "location": "",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "business"
+      ],
+      "salary": "",
+      "posted": "2026-12-10T08:01:04+00:00"
     },
     {
       "title": "Core Systems Automation Engineer",
@@ -122,28 +196,40 @@
       "posted": "2026-12-07T18:20:10+00:00"
     },
     {
-      "title": "Customer Success Manager, Strategic Accounts",
-      "company": "ECP",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "source": "Remote OK",
+      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+      "company": "TEACHY Education",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592",
+      "source": "Arbeitnow",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-07T18:00:12+00:00"
+      "posted": ""
     },
     {
-      "title": "Implementation Specialist",
-      "company": "BusRight",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
-      "source": "Remote OK",
+      "title": "Senior Technical Business Analyst",
+      "company": "SkyCell AG",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/skycell-ag/remote-senior-technical-business-analyst-london-452667",
+      "source": "Arbeitnow",
       "families": [
-        "implementation"
+        "business"
       ],
       "salary": "",
-      "posted": "2026-12-07T17:00:59+00:00"
+      "posted": ""
+    },
+    {
+      "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
+      "company": "Keywords Intl1",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-france-8977",
+      "source": "Arbeitnow",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -155,22 +241,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 5
+      "matches": 9
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 3
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
