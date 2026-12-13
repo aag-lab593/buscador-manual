@@ -1,138 +1,137 @@
 {
-  "updated_at": "2026-12-12T05:53:13.454395+00:00",
+  "updated_at": "2026-12-13T04:26:15.429013+00:00",
   "jobs": [
     {
-      "title": "Senior Software Engineer, Internal Tools & AI Automation",
-      "company": "TRM Labs",
-      "location": "Brazil,  Canada,  USA",
-      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "title": "Strategy & Operations Manager, Global Operations & Service",
+      "company": "TripActions",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-12T18:30:02+00:00"
+    },
+    {
+      "title": "Senior Customer Success Engineer",
+      "company": "BriteCore",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168692-senior-customer-success-engineer-4",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-12T18:29:56+00:00"
+    },
+    {
+      "title": "Revenue Operations Leader, Strategy & Planning",
+      "company": "Contentstack",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168684-revenue-operations-leader-strategy-planning-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-12T18:29:20+00:00"
+    },
+    {
+      "title": "Director, Digital Analytics, Experimentation, & Automation",
+      "company": "iFIT",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation",
       "source": "Jobicy",
       "families": [
         "ai"
       ],
       "salary": "",
-      "posted": "2026-12-11T13:37:01+00:00"
+      "posted": "2026-12-12T11:57:30+00:00"
     },
     {
-      "title": "Security Operations Analyst",
-      "company": "Huntress",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/168525-security-operations-analyst-3",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T13:36:39+00:00"
-    },
-    {
-      "title": "Customer Success Manager, Public Sector (German Speaking)",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
+      "title": "Senior Manager, Customer Success",
+      "company": "Okta",
+      "location": "Germany",
+      "url": "https://jobicy.com/jobs/168630-senior-manager-customer-success-4",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-11T13:36:31+00:00"
+      "posted": "2026-12-12T09:27:46+00:00"
     },
     {
-      "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
-      "company": "Panopto",
-      "location": "EMEA",
-      "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
+      "title": "Customer Success Manager I | Spain",
+      "company": "ExtraHop",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/168622-customer-success-manager-i-spain-2",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-11T13:36:24+00:00"
+      "posted": "2026-12-12T09:26:56+00:00"
     },
     {
-      "title": "Client Success Manager",
-      "company": "Rithum",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168515-client-success-manager-8",
+      "title": "Test Automation Engineer",
+      "company": "Lingaro",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/168619-test-automation-engineer",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "ai"
       ],
       "salary": "",
-      "posted": "2026-12-11T13:21:11+00:00"
+      "posted": "2026-12-12T09:25:52+00:00"
     },
     {
-      "title": "Client Operations Associate",
-      "company": "Rithum",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168511-client-operations-associate",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T13:21:03+00:00"
-    },
-    {
-      "title": "Legal Operations Specialist",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T12:45:43+00:00"
-    },
-    {
-      "title": "Content Operations - Audiobooks",
-      "company": "Elevenlabs",
-      "location": "Brazil,  Canada,  Spain,  UK,  USA",
-      "url": "https://jobicy.com/jobs/168491-content-operations-audiobooks",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T12:36:56+00:00"
-    },
-    {
-      "title": "Learner, People Operations",
-      "company": "Chomps",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168479-learner-people-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T09:38:10+00:00"
-    },
-    {
-      "title": "Legal Expert (Legal Operations & Support)",
-      "company": "micro1",
+      "title": "Customer Experience Specialist – CO₂ Refrigeration Systems",
+      "company": "Panasonic Well",
       "location": "",
-      "url": "https://himalayas.app/companies/micro1/jobs/legal-expert-legal-operations-support?utm_source=api",
+      "url": "https://himalayas.app/companies/panasonic/jobs/customer-experience-specialist-co-refrigeration-systems?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "1796994010"
+      "posted": "1797123738"
     },
     {
-      "title": "Operations Lead",
-      "company": "Clera",
-      "location": "",
-      "url": "https://himalayas.app/companies/clera/jobs/operations-lead?utm_source=api",
-      "source": "Himalayas",
+      "title": "Executive Business Partner (Executive Assistant)",
+      "company": "The Nielsen Company",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "source": "Remote OK",
+      "families": [
+        "executive"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T20:40:07+00:00"
+    },
+    {
+      "title": "Revenue Operations Analyst",
+      "company": "QAD, Inc.",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+      "source": "Remote OK",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1797043606"
+      "posted": "2026-12-11T18:20:08+00:00"
+    },
+    {
+      "title": "Client Success Engineer",
+      "company": "Lucidworks",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T16:20:11+00:00"
     },
     {
       "title": "Business Operations & Admin Coordinator",
@@ -172,61 +171,13 @@
       "posted": "2026-12-08T14:20:13+00:00"
     },
     {
-      "title": "Senior Project Manager, Automation & AI Transformation",
-      "company": "Ensono",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-      "source": "Remote OK",
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
+      "source": "Arbeitnow",
       "families": [
         "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-08T03:20:13+00:00"
-    },
-    {
-      "title": "Customer Success Manager",
-      "company": "Esendex",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T18:20:10+00:00"
-    },
-    {
-      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
-      "company": "TEACHY Education",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Senior Technical Business Analyst",
-      "company": "SkyCell AG",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/skycell-ag/remote-senior-technical-business-analyst-london-452667",
-      "source": "Arbeitnow",
-      "families": [
-        "business"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
-      "company": "Keywords Intl1",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-france-8977",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
       ],
       "salary": "",
       "posted": ""
@@ -241,22 +192,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 9
+      "matches": 7
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
