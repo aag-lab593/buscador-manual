@@ -1,66 +1,65 @@
 {
-  "updated_at": "2026-12-14T03:46:42.835377+00:00",
+  "updated_at": "2026-12-15T10:04:33.040346+00:00",
   "jobs": [
     {
-      "title": "Manufacturing Operations Manager- Modular Data Centers",
-      "company": "Armada",
-      "location": "Ireland",
-      "url": "https://jobicy.com/jobs/168817-manufacturing-operations-manager-modular-data-centers",
+      "title": "Senior IBM Business Automation Workflow (BAW) Developer",
+      "company": "Oowlish Technology",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/161941-senior-ibm-business-automation-workflow-baw-developer",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T03:26:16+00:00"
+    },
+    {
+      "title": "Interim Director of Financial Operations & Control",
+      "company": "Monzo",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/162219-interim-director-of-financial-operations-control",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-13T12:08:52+00:00"
+      "posted": "2026-12-15T03:25:32+00:00"
     },
     {
-      "title": "Manager, Customer Success and Onboarding - BitTitan",
-      "company": "Idera, Inc.",
-      "location": "",
-      "url": "https://himalayas.app/companies/idera-inc/jobs/manager-customer-success-and-onboarding-bittitan?utm_source=api",
-      "source": "Himalayas",
+      "title": "KYB Operations Lead, UK",
+      "company": "Ramp",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/162198-kyb-operations-lead-uk",
+      "source": "Jobicy",
       "families": [
-        "customer",
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T03:25:21+00:00"
+    },
+    {
+      "title": "District Onboarding Manager",
+      "company": "ClassDojo",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/162178-district-onboarding-manager",
+      "source": "Jobicy",
+      "families": [
         "implementation"
       ],
       "salary": "",
-      "posted": "1797210498"
+      "posted": "2026-12-15T03:25:01+00:00"
     },
     {
-      "title": "Regional Finance & Operations Manager (Southeast Asia)",
-      "company": "Turnkey Consulting",
-      "location": "",
-      "url": "https://himalayas.app/companies/turnkey-consulting/jobs/regional-finance-operations-manager-southeast-asia?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1797210378"
-    },
-    {
-      "title": "Head of Customer Operations",
-      "company": "Rocketscout",
-      "location": "",
-      "url": "https://himalayas.app/companies/rocketscout/jobs/head-of-customer-operations?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1797210306"
-    },
-    {
-      "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
-      "company": "Coinbase",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-onboarding-growth-yield-coinbase-1138902",
+      "title": "Customer Success Account Manager",
+      "company": "Adobe",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
       "source": "Remote OK",
       "families": [
-        "implementation"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-13T00:00:09+00:00"
+      "posted": "2026-12-14T09:00:22+00:00"
     },
     {
       "title": "Executive Business Partner (Executive Assistant)",
@@ -133,12 +132,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 3
+      "matches": 0
     },
     {
       "source": "Remote OK",
