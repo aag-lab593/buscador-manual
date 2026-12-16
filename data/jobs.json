@@ -1,54 +1,113 @@
 {
-  "updated_at": "2026-12-16T05:56:55.373858+00:00",
+  "updated_at": "2026-12-16T21:04:07.684848+00:00",
   "jobs": [
     {
-      "title": "Executive Assistant to the CEO",
-      "company": "Supabase",
-      "location": "APAC",
-      "url": "https://jobicy.com/jobs/155393-executive-assistant-to-the-ceo-3",
+      "title": "Director, Enterprise and Strategic Implementation",
+      "company": "Motive",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
       "source": "Jobicy",
       "families": [
-        "executive"
+        "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-16T02:55:57+00:00"
+      "posted": "2026-12-16T15:23:39+00:00"
     },
     {
-      "title": "Fuse - AI Engineer, People Operations",
-      "company": "Silver.dev",
-      "location": "LATAM",
-      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+      "title": "Scale Customer Success Manager",
+      "company": "Amplemarket",
+      "location": "Europe,  USA",
+      "url": "https://jobicy.com/jobs/169459-scale-customer-success-manager",
       "source": "Jobicy",
       "families": [
-        "operations",
-        "people"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-15T13:44:34+00:00"
+      "posted": "2026-12-16T10:45:27+00:00"
     },
     {
-      "title": "Customer Service Operations Analyst",
-      "company": "Instructure",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/169212-customer-service-operations-analyst",
+      "title": "Salesforce Operations Senior Manager",
+      "company": "Superside",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/169456-salesforce-operations-senior-manager",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-15T13:42:13+00:00"
+      "posted": "2026-12-16T10:44:51+00:00"
     },
     {
-      "title": "Compensation Specialist, Compensation Operations",
-      "company": "Liberty Mutual",
+      "title": "Deal Operations Support",
+      "company": "Okta",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/169450-deal-operations-support",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T10:44:00+00:00"
+    },
+    {
+      "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
+      "company": "Headway.co",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T10:40:36+00:00"
+    },
+    {
+      "title": "Customer Success Manager",
+      "company": "Parallels",
       "location": "",
-      "url": "https://himalayas.app/companies/liberty-mutual/jobs/compensation-specialist-compensation-operations?utm_source=api",
+      "url": "https://himalayas.app/companies/parallels/jobs/customer-success-manager?utm_source=api",
       "source": "Himalayas",
       "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1797409039"
+    },
+    {
+      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T12:20:22+00:00"
+    },
+    {
+      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T08:00:22+00:00"
+    },
+    {
+      "title": "Product Marketing Operations Director",
+      "company": "Workiva",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
+      "source": "Remote OK",
+      "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1797344837"
+      "posted": "2026-12-15T06:40:21+00:00"
     },
     {
       "title": "Implementation Consultant",
@@ -124,13 +183,25 @@
       "posted": "2026-12-10T08:01:04+00:00"
     },
     {
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "company": "Customs Support Group",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "title": "Client Success Manager - 100% Remote (m/w/d)",
+      "company": "Digistore24",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
       "source": "Arbeitnow",
       "families": [
-        "ai"
+        "customer"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+      "company": "TEACHY Education",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
       ],
       "salary": "",
       "posted": ""
@@ -145,7 +216,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 3
+      "matches": 5
     },
     {
       "source": "Himalayas",
@@ -155,12 +226,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 6
+      "matches": 9
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
