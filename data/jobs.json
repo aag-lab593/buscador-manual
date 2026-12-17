@@ -1,77 +1,127 @@
 {
-  "updated_at": "2026-12-16T21:04:07.684848+00:00",
+  "updated_at": "2026-12-17T17:55:11.168290+00:00",
   "jobs": [
     {
-      "title": "Director, Enterprise and Strategic Implementation",
-      "company": "Motive",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
+      "title": "Client Success Specialist",
+      "company": "Foundry for Good",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/169663-client-success-specialist-3",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T13:59:40+00:00"
+    },
+    {
+      "title": "Implementation Consultant",
+      "company": "Hudl",
+      "location": "China",
+      "url": "https://jobicy.com/jobs/169645-implementation-consultant-6",
       "source": "Jobicy",
       "families": [
         "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-16T15:23:39+00:00"
+      "posted": "2026-12-17T13:53:07+00:00"
     },
     {
-      "title": "Scale Customer Success Manager",
-      "company": "Amplemarket",
-      "location": "Europe,  USA",
-      "url": "https://jobicy.com/jobs/169459-scale-customer-success-manager",
+      "title": "Customer Success Account Manager, Mid-Market - German",
+      "company": "Samsara",
+      "location": "Germany",
+      "url": "https://jobicy.com/jobs/169631-customer-success-account-manager-mid-market-german-2",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-16T10:45:27+00:00"
+      "posted": "2026-12-17T13:51:26+00:00"
     },
     {
-      "title": "Salesforce Operations Senior Manager",
-      "company": "Superside",
-      "location": "Spain",
-      "url": "https://jobicy.com/jobs/169456-salesforce-operations-senior-manager",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T10:44:51+00:00"
-    },
-    {
-      "title": "Deal Operations Support",
-      "company": "Okta",
-      "location": "Philippines",
-      "url": "https://jobicy.com/jobs/169450-deal-operations-support",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T10:44:00+00:00"
-    },
-    {
-      "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
-      "company": "Headway.co",
+      "title": "Senior People Operations Specialist",
+      "company": "Peerspace",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness",
+      "url": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2",
       "source": "Jobicy",
       "families": [
-        "ai"
+        "operations",
+        "people"
       ],
       "salary": "",
-      "posted": "2026-12-16T10:40:36+00:00"
+      "posted": "2026-12-17T11:48:57+00:00"
     },
     {
-      "title": "Customer Success Manager",
-      "company": "Parallels",
+      "title": "Client Success Operations Manager",
+      "company": "Maven Clinic",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169624-client-success-operations-manager",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T11:48:54+00:00"
+    },
+    {
+      "title": "Program Manager, Customer Success",
+      "company": "WellHive",
       "location": "",
-      "url": "https://himalayas.app/companies/parallels/jobs/customer-success-manager?utm_source=api",
+      "url": "https://himalayas.app/companies/wellhive/jobs/program-manager-customer-success?utm_source=api",
       "source": "Himalayas",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1797409039"
+      "posted": "1797520390"
+    },
+    {
+      "title": "Lead Sales Operations Specialist",
+      "company": "CDW",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T13:40:08+00:00"
+    },
+    {
+      "title": "Data Ctr Operations Support",
+      "company": "Unisys",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T08:40:07+00:00"
+    },
+    {
+      "title": "Customer Success Manager (E-Invoicing)",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T07:00:08+00:00"
+    },
+    {
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T00:00:09+00:00"
     },
     {
       "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
@@ -96,18 +146,6 @@
       ],
       "salary": "",
       "posted": "2026-12-15T08:00:22+00:00"
-    },
-    {
-      "title": "Product Marketing Operations Director",
-      "company": "Workiva",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T06:40:21+00:00"
     },
     {
       "title": "Implementation Consultant",
@@ -170,38 +208,25 @@
       "posted": "2026-12-11T16:20:11+00:00"
     },
     {
-      "title": "Business Operations & Admin Coordinator",
-      "company": "D2B",
-      "location": "",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "business"
-      ],
-      "salary": "",
-      "posted": "2026-12-10T08:01:04+00:00"
-    },
-    {
-      "title": "Client Success Manager - 100% Remote (m/w/d)",
-      "company": "Digistore24",
-      "location": "Hanover",
-      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
+      "title": "Head of Revenue Operations",
+      "company": "Haut Ai",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-revenue-operations-71869",
       "source": "Arbeitnow",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
       "posted": ""
     },
     {
-      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
-      "company": "TEACHY Education",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
+      "title": "E-Commerce & Operations Manager",
+      "company": "Pahle GmbH",
+      "location": "Groß-Gerau",
+      "url": "https://www.arbeitnow.com/jobs/companies/pahle-gmbh/e-commerce-operations-manager-gross-gerau-43320",
       "source": "Arbeitnow",
       "families": [
-        "customer"
+        "operations"
       ],
       "salary": "",
       "posted": ""
@@ -226,7 +251,7 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 9
+      "matches": 11
     },
     {
       "source": "Arbeitnow",
