@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:55:11.168290+00:00",
+  "updated_at": "2026-12-17T23:38:01.823276+00:00",
   "jobs": [
     {
       "title": "Client Success Specialist",
@@ -64,16 +64,17 @@
       "posted": "2026-12-17T11:48:54+00:00"
     },
     {
-      "title": "Program Manager, Customer Success",
-      "company": "WellHive",
+      "title": "Customer Support Specialist (Hospitality) German, English",
+      "company": "Everhelp",
       "location": "",
-      "url": "https://himalayas.app/companies/wellhive/jobs/program-manager-customer-success?utm_source=api",
+      "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "customer"
+        "customer",
+        "hospitality"
       ],
       "salary": "",
-      "posted": "1797520390"
+      "posted": "1797545985"
     },
     {
       "title": "Lead Sales Operations Specialist",
@@ -208,6 +209,31 @@
       "posted": "2026-12-11T16:20:11+00:00"
     },
     {
+      "title": "Kundenbetreuung (Customer Support/Success) (m/w/d)",
+      "company": "TutorSpace GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/tutorspace-gmbh/kundenbetreuung-customer-support-success-berlin-270883",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "company": "1KOMMA5˚",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+      "source": "Arbeitnow",
+      "families": [
+        "operations",
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
       "title": "Head of Revenue Operations",
       "company": "Haut Ai",
       "location": "Remote",
@@ -256,7 +282,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 2
+      "matches": 4
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
