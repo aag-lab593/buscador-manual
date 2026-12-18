@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:42:57.952696+00:00",
+  "updated_at": "2026-12-18T23:42:53.665516+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -36,56 +36,6 @@
       ],
       "salary": "",
       "posted": "2026-12-18T13:13:20+00:00"
-    },
-    {
-      "title": "AIS Operations Specialist",
-      "company": "Welo Global",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/169804-ais-operations-specialist",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T12:42:46+00:00"
-    },
-    {
-      "title": "Clinical Operations Process Manager",
-      "company": "Alimentiv",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/169794-clinical-operations-process-manager",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T12:41:09+00:00"
-    },
-    {
-      "title": "Senior People Operations Specialist",
-      "company": "Fullscript",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/169789-senior-people-operations-specialist-3",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T12:27:22+00:00"
-    },
-    {
-      "title": "Business Operations Director",
-      "company": "HackerOne",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/169784-business-operations-director-2",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "business"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T12:26:48+00:00"
     },
     {
       "title": "Vice President, Customer Operations",
@@ -220,46 +170,10 @@
       "posted": "2026-12-14T20:20:21+00:00"
     },
     {
-      "title": "Automation Engineer (m/w/d)",
-      "company": "group24 AG",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-      "source": "Arbeitnow",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Director Operations – Procurement | Strategischer & Operativer Einkauf (w/m/d)",
-      "company": "enomyc GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-director-operations-procurement-strategischer-operativer-einkauf-stuttgart-323011",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Junior Business Analyst / Functional Consultant Ivalua – SRM & S2C (m/w/d)",
-      "company": "parasus GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-business-analyst-functional-consultant-ivalua-srm-s2c-berlin-249869",
-      "source": "Arbeitnow",
-      "families": [
-        "business"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
-      "company": "qiibee",
-      "location": "Zug",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
+      "title": "Client Success Manager - 100% Remote (m/w/d)",
+      "company": "Digistore24",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
       "source": "Arbeitnow",
       "families": [
         "customer"
@@ -277,7 +191,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 6
+      "matches": 2
     },
     {
       "source": "Himalayas",
@@ -292,7 +206,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 4
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
