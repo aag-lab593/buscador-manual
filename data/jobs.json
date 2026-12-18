@@ -1,92 +1,127 @@
 {
-  "updated_at": "2026-12-17T23:38:01.823276+00:00",
+  "updated_at": "2026-12-18T17:42:57.952696+00:00",
   "jobs": [
     {
-      "title": "Client Success Specialist",
-      "company": "Foundry for Good",
-      "location": "Philippines",
-      "url": "https://jobicy.com/jobs/169663-client-success-specialist-3",
-      "source": "Jobicy",
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
       "families": [
-        "customer"
+        "operations"
       ],
-      "salary": "",
-      "posted": "2026-12-17T13:59:40+00:00"
+      "salary": "$75k - $95k",
+      "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Implementation Consultant",
-      "company": "Hudl",
-      "location": "China",
-      "url": "https://jobicy.com/jobs/169645-implementation-consultant-6",
+      "title": "Onboarding Specialist",
+      "company": "Cordance",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169899-onboarding-specialist-2",
       "source": "Jobicy",
       "families": [
         "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-17T13:53:07+00:00"
+      "posted": "2026-12-18T13:14:09+00:00"
     },
     {
-      "title": "Customer Success Account Manager, Mid-Market - German",
-      "company": "Samsara",
-      "location": "Germany",
-      "url": "https://jobicy.com/jobs/169631-customer-success-account-manager-mid-market-german-2",
+      "title": "Customer Support Specialist",
+      "company": "Cordance",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169891-customer-support-specialist-9",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-17T13:51:26+00:00"
+      "posted": "2026-12-18T13:13:20+00:00"
+    },
+    {
+      "title": "AIS Operations Specialist",
+      "company": "Welo Global",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/169804-ais-operations-specialist",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T12:42:46+00:00"
+    },
+    {
+      "title": "Clinical Operations Process Manager",
+      "company": "Alimentiv",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/169794-clinical-operations-process-manager",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T12:41:09+00:00"
     },
     {
       "title": "Senior People Operations Specialist",
-      "company": "Peerspace",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2",
+      "company": "Fullscript",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/169789-senior-people-operations-specialist-3",
       "source": "Jobicy",
       "families": [
         "operations",
         "people"
       ],
       "salary": "",
-      "posted": "2026-12-17T11:48:57+00:00"
+      "posted": "2026-12-18T12:27:22+00:00"
     },
     {
-      "title": "Client Success Operations Manager",
-      "company": "Maven Clinic",
+      "title": "Business Operations Director",
+      "company": "HackerOne",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/169624-client-success-operations-manager",
+      "url": "https://jobicy.com/jobs/169784-business-operations-director-2",
       "source": "Jobicy",
       "families": [
         "operations",
-        "customer"
+        "business"
       ],
       "salary": "",
-      "posted": "2026-12-17T11:48:54+00:00"
+      "posted": "2026-12-18T12:26:48+00:00"
     },
     {
-      "title": "Customer Support Specialist (Hospitality) German, English",
-      "company": "Everhelp",
+      "title": "Vice President, Customer Operations",
+      "company": "Powerfleet",
       "location": "",
-      "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english?utm_source=api",
+      "url": "https://himalayas.app/companies/powerfleet/jobs/vice-president-customer-operations?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "customer",
-        "hospitality"
+        "operations"
       ],
       "salary": "",
-      "posted": "1797545985"
+      "posted": "1797598048"
     },
     {
-      "title": "Lead Sales Operations Specialist",
-      "company": "CDW",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+      "title": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
+      "company": "Aqilea",
+      "location": "",
+      "url": "https://himalayas.app/companies/aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "1797598254"
+    },
+    {
+      "title": "Service Operations Lead",
+      "company": "Valsoft Corporation",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
       "source": "Remote OK",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-16T13:40:08+00:00"
+      "posted": "2026-12-17T05:40:07+00:00"
     },
     {
       "title": "Data Ctr Operations Support",
@@ -185,59 +220,22 @@
       "posted": "2026-12-14T20:20:21+00:00"
     },
     {
-      "title": "Customer Success Account Manager",
-      "company": "Adobe",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-14T09:00:22+00:00"
-    },
-    {
-      "title": "Client Success Engineer",
-      "company": "Lucidworks",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T16:20:11+00:00"
-    },
-    {
-      "title": "Kundenbetreuung (Customer Support/Success) (m/w/d)",
-      "company": "TutorSpace GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/tutorspace-gmbh/kundenbetreuung-customer-support-success-berlin-270883",
+      "title": "Automation Engineer (m/w/d)",
+      "company": "group24 AG",
+      "location": "Düsseldorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
       "source": "Arbeitnow",
       "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
-      "company": "1KOMMA5˚",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
-      "source": "Arbeitnow",
-      "families": [
-        "operations",
         "ai"
       ],
       "salary": "",
       "posted": ""
     },
     {
-      "title": "Head of Revenue Operations",
-      "company": "Haut Ai",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-revenue-operations-71869",
+      "title": "Director Operations – Procurement | Strategischer & Operativer Einkauf (w/m/d)",
+      "company": "enomyc GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-director-operations-procurement-strategischer-operativer-einkauf-stuttgart-323011",
       "source": "Arbeitnow",
       "families": [
         "operations"
@@ -246,13 +244,25 @@
       "posted": ""
     },
     {
-      "title": "E-Commerce & Operations Manager",
-      "company": "Pahle GmbH",
-      "location": "Groß-Gerau",
-      "url": "https://www.arbeitnow.com/jobs/companies/pahle-gmbh/e-commerce-operations-manager-gross-gerau-43320",
+      "title": "Junior Business Analyst / Functional Consultant Ivalua – SRM & S2C (m/w/d)",
+      "company": "parasus GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-business-analyst-functional-consultant-ivalua-srm-s2c-berlin-249869",
       "source": "Arbeitnow",
       "families": [
-        "operations"
+        "business"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
+      "company": "qiibee",
+      "location": "Zug",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
       ],
       "salary": "",
       "posted": ""
@@ -262,22 +272,22 @@
     {
       "source": "Remotive",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 11
+      "matches": 9
     },
     {
       "source": "Arbeitnow",
