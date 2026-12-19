@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:04:23.877748+00:00",
+  "updated_at": "2026-12-19T23:01:36.086303+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -24,18 +24,6 @@
       ],
       "salary": "",
       "posted": "2026-12-19T12:20:27+00:00"
-    },
-    {
-      "title": "Customer Success Manager (Legal Teams)",
-      "company": "Wansom AI",
-      "location": "",
-      "url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "1797630062"
     },
     {
       "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
@@ -173,7 +161,7 @@
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Remote OK",
