@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:42:53.665516+00:00",
+  "updated_at": "2026-12-19T17:04:23.877748+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,65 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Onboarding Specialist",
-      "company": "Cordance",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/169899-onboarding-specialist-2",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "company": "Dropbox",
+      "location": "Ireland",
+      "url": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
       "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T13:14:09+00:00"
-    },
-    {
-      "title": "Customer Support Specialist",
-      "company": "Cordance",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/169891-customer-support-specialist-9",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T13:13:20+00:00"
-    },
-    {
-      "title": "Vice President, Customer Operations",
-      "company": "Powerfleet",
-      "location": "",
-      "url": "https://himalayas.app/companies/powerfleet/jobs/vice-president-customer-operations?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1797598048"
-    },
-    {
-      "title": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
-      "company": "Aqilea",
-      "location": "",
-      "url": "https://himalayas.app/companies/aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist?utm_source=api",
-      "source": "Himalayas",
       "families": [
         "ai"
       ],
       "salary": "",
-      "posted": "1797598254"
+      "posted": "2026-12-19T12:20:27+00:00"
+    },
+    {
+      "title": "Customer Success Manager (Legal Teams)",
+      "company": "Wansom AI",
+      "location": "",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1797630062"
+    },
+    {
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T13:00:08+00:00"
+    },
+    {
+      "title": "Director of AI Operations",
+      "company": "AppGate Cybersecurity, Inc.",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T07:40:06+00:00"
+    },
+    {
+      "title": "Senior Manager, AI-Enabled Operations",
+      "company": "Tilt",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T05:00:07+00:00"
     },
     {
       "title": "Service Operations Lead",
@@ -144,42 +157,6 @@
       ],
       "salary": "",
       "posted": "2026-12-15T04:40:20+00:00"
-    },
-    {
-      "title": "SMB Onboarding Coach",
-      "company": "Cloudbeds",
-      "location": "Indonesia",
-      "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T00:00:18+00:00"
-    },
-    {
-      "title": "Media Operations Associate Director",
-      "company": "EVERSANA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-14T20:20:21+00:00"
-    },
-    {
-      "title": "Client Success Manager - 100% Remote (m/w/d)",
-      "company": "Digistore24",
-      "location": "Hanover",
-      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -191,22 +168,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 9
+      "matches": 10
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
