@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:01:36.086303+00:00",
+  "updated_at": "2026-12-20T17:20:28.255652+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,16 +14,101 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "company": "Dropbox",
-      "location": "Ireland",
-      "url": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
+      "title": "Senior Accounting Specialist, Onboarding",
+      "company": "Cloudbeds",
+      "location": "LATAM,  Canada,  Europe",
+      "url": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding",
       "source": "Jobicy",
       "families": [
-        "ai"
+        "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-19T12:20:27+00:00"
+      "posted": "2026-12-20T09:19:47+00:00"
+    },
+    {
+      "title": "Manager of Mid-Market Customer Success - EMEA",
+      "company": "Ashby",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T09:14:49+00:00"
+    },
+    {
+      "title": "Junior Quality and Billing Operations Specialist | Edlight",
+      "company": "Boosta",
+      "location": "",
+      "url": "https://himalayas.app/companies/boosta/jobs/junior-quality-and-billing-operations-specialist-edlight?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1797786228"
+    },
+    {
+      "title": "Onboarding Engineer - MEXICO",
+      "company": "CDW",
+      "location": "North America",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T10:20:08+00:00"
+    },
+    {
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T09:20:07+00:00"
+    },
+    {
+      "title": "People Operations Lead",
+      "company": "HighLevel",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T08:20:07+00:00"
+    },
+    {
+      "title": "IT & Compliance Operations Lead",
+      "company": "Ethena",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T02:20:08+00:00"
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "VergeSense",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T00:40:07+00:00"
     },
     {
       "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
@@ -99,52 +184,17 @@
       "posted": "2026-12-16T07:00:08+00:00"
     },
     {
-      "title": "Referral Operations Representative (Bilingual - Spanish)",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-      "source": "Remote OK",
+      "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
+      "company": "ProviPanda GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
+      "source": "Arbeitnow",
       "families": [
-        "operations"
+        "operations",
+        "business"
       ],
       "salary": "",
-      "posted": "2026-12-16T00:00:09+00:00"
-    },
-    {
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-      "source": "Remote OK",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T12:20:22+00:00"
-    },
-    {
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-      "source": "Remote OK",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T08:00:22+00:00"
-    },
-    {
-      "title": "Implementation Consultant",
-      "company": "Valsoft Corporation",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T04:40:20+00:00"
+      "posted": ""
     }
   ],
   "sources": [
@@ -156,22 +206,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 10
+      "matches": 11
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
