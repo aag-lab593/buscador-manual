@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:20:28.255652+00:00",
+  "updated_at": "2026-12-20T23:34:16.460463+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,6 +14,30 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
+      "title": "Digital Customer Success Manager, Corporate",
+      "company": "AlphaSense",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T14:59:27+00:00"
+    },
+    {
+      "title": "Sr. Customer Success Executive",
+      "company": "Luma Health",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170190-sr-customer-success-executive",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T14:59:21+00:00"
+    },
+    {
       "title": "Senior Accounting Specialist, Onboarding",
       "company": "Cloudbeds",
       "location": "LATAM,  Canada,  Europe",
@@ -26,28 +50,16 @@
       "posted": "2026-12-20T09:19:47+00:00"
     },
     {
-      "title": "Manager of Mid-Market Customer Success - EMEA",
-      "company": "Ashby",
-      "location": "Europe",
-      "url": "https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T09:14:49+00:00"
-    },
-    {
-      "title": "Junior Quality and Billing Operations Specialist | Edlight",
-      "company": "Boosta",
+      "title": "Security Operations & Architecture Lead",
+      "company": "Eudia",
       "location": "",
-      "url": "https://himalayas.app/companies/boosta/jobs/junior-quality-and-billing-operations-specialist-edlight?utm_source=api",
+      "url": "https://himalayas.app/companies/eudia/jobs/security-operations-architecture-lead?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1797786228"
+      "posted": "1797800723"
     },
     {
       "title": "Onboarding Engineer - MEXICO",
@@ -206,7 +218,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas",
