@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:34:16.460463+00:00",
+  "updated_at": "2026-12-21T21:03:24.277609+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,53 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Digital Customer Success Manager, Corporate",
-      "company": "AlphaSense",
+      "title": "QA Automation Engineer, Oracle ERP",
+      "company": "Discord",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate",
+      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T10:49:47+00:00"
+    },
+    {
+      "title": "Sr. Customer Success Manager",
+      "company": "Contentstack",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170296-sr-customer-success-manager-13",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-20T14:59:27+00:00"
+      "posted": "2026-12-21T10:49:44+00:00"
     },
     {
-      "title": "Sr. Customer Success Executive",
-      "company": "Luma Health",
+      "title": "People AI Operations Specialist",
+      "company": "Deepgram",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/170190-sr-customer-success-executive",
+      "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T10:48:08+00:00"
+    },
+    {
+      "title": "Business Application Specialist (Customer Success & Support)",
+      "company": "Pleo",
+      "location": "Portugal,  Spain",
+      "url": "https://jobicy.com/jobs/170253-business-application-specialist-customer-success-support",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-20T14:59:21+00:00"
-    },
-    {
-      "title": "Senior Accounting Specialist, Onboarding",
-      "company": "Cloudbeds",
-      "location": "LATAM,  Canada,  Europe",
-      "url": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T09:19:47+00:00"
-    },
-    {
-      "title": "Security Operations & Architecture Lead",
-      "company": "Eudia",
-      "location": "",
-      "url": "https://himalayas.app/companies/eudia/jobs/security-operations-architecture-lead?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1797800723"
+      "posted": "2026-12-21T10:40:43+00:00"
     },
     {
       "title": "Onboarding Engineer - MEXICO",
@@ -123,18 +124,6 @@
       "posted": "2026-12-19T00:40:07+00:00"
     },
     {
-      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
-      "source": "Remote OK",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T13:00:08+00:00"
-    },
-    {
       "title": "Director of AI Operations",
       "company": "AppGate Cybersecurity, Inc.",
       "location": "US Only",
@@ -170,43 +159,6 @@
       ],
       "salary": "",
       "posted": "2026-12-17T05:40:07+00:00"
-    },
-    {
-      "title": "Data Ctr Operations Support",
-      "company": "Unisys",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T08:40:07+00:00"
-    },
-    {
-      "title": "Customer Success Manager (E-Invoicing)",
-      "company": "Thomson Reuters",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
-      "source": "Remote OK",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T07:00:08+00:00"
-    },
-    {
-      "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
-      "company": "ProviPanda GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
-      "source": "Arbeitnow",
-      "families": [
-        "operations",
-        "business"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -218,22 +170,22 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 3
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 11
+      "matches": 8
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
