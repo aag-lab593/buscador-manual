@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:03:24.277609+00:00",
+  "updated_at": "2026-12-22T19:19:40.523320+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,53 +14,124 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "QA Automation Engineer, Oracle ERP",
-      "company": "Discord",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
       "source": "Jobicy",
       "families": [
         "ai"
       ],
       "salary": "",
-      "posted": "2026-12-21T10:49:47+00:00"
+      "posted": "2026-12-22T11:33:34+00:00"
     },
     {
-      "title": "Sr. Customer Success Manager",
-      "company": "Contentstack",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170296-sr-customer-success-manager-13",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
       "source": "Jobicy",
       "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T10:49:44+00:00"
-    },
-    {
-      "title": "People AI Operations Specialist",
-      "company": "Deepgram",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
-      "source": "Jobicy",
-      "families": [
-        "operations",
         "ai"
       ],
       "salary": "",
-      "posted": "2026-12-21T10:48:08+00:00"
+      "posted": "2026-12-22T11:32:39+00:00"
     },
     {
-      "title": "Business Application Specialist (Customer Success & Support)",
-      "company": "Pleo",
-      "location": "Portugal,  Spain",
-      "url": "https://jobicy.com/jobs/170253-business-application-specialist-customer-success-support",
+      "title": "Project Coordinator",
+      "company": "Alimentiv",
+      "location": "Hungary,  Poland,  Romania",
+      "url": "https://jobicy.com/jobs/170502-project-coordinator",
+      "source": "Jobicy",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T11:32:35+00:00"
+    },
+    {
+      "title": "Product Operations Manager",
+      "company": "Binance",
+      "location": "Hong Kong",
+      "url": "https://jobicy.com/jobs/170499-product-operations-manager",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T11:32:31+00:00"
+    },
+    {
+      "title": "Customer Success Manager, Fixed-Term — Parental Leave Coverage",
+      "company": "ActiveCampaign",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/170489-customer-success-manager-fixed-term-parental-leave-coverage",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-21T10:40:43+00:00"
+      "posted": "2026-12-22T11:25:40+00:00"
+    },
+    {
+      "title": "Director, Operations (Specialty Pharmacy)",
+      "company": "Shields Health Solutions",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170465-director-operations-specialty-pharmacy",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T11:17:25+00:00"
+    },
+    {
+      "title": "Senior Director, Technology Operations, Marketplace",
+      "company": "Walmart - Internal",
+      "location": "",
+      "url": "https://himalayas.app/companies/walmart-com/jobs/senior-director-technology-operations-marketplace?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1797958681"
+    },
+    {
+      "title": "Director, FP&A - Product & Operations",
+      "company": "iFIT",
+      "location": "",
+      "url": "https://himalayas.app/companies/ifit/jobs/director-fp-a-product-operations?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1797958649"
+    },
+    {
+      "title": "Operations Analyst-2",
+      "company": "OneForma",
+      "location": "",
+      "url": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-2?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1797958617"
+    },
+    {
+      "title": "Sr. Automation QA Engineer",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "source": "Remote OK",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T04:40:09+00:00"
     },
     {
       "title": "Onboarding Engineer - MEXICO",
@@ -149,16 +220,28 @@
       "posted": "2026-12-18T05:00:07+00:00"
     },
     {
-      "title": "Service Operations Lead",
-      "company": "Valsoft Corporation",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-      "source": "Remote OK",
+      "title": "Customer Operations Executive (3-month FTC)",
+      "company": "Moneybox",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771",
+      "source": "Arbeitnow",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-17T05:40:07+00:00"
+      "posted": ""
+    },
+    {
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "company": "Itility B.V.",
+      "location": "Werken op afstand",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "source": "Arbeitnow",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -170,12 +253,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 6
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 0
+      "matches": 3
     },
     {
       "source": "Remote OK",
@@ -185,7 +268,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
