@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:29:11.024435+00:00",
+  "updated_at": "2026-12-23T18:59:18.582958+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,76 +14,113 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
-      "source": "Jobicy",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T11:33:34+00:00"
-    },
-    {
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
-      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
-      "source": "Jobicy",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T11:32:39+00:00"
-    },
-    {
-      "title": "Project Coordinator",
-      "company": "Alimentiv",
-      "location": "Hungary,  Poland,  Romania",
-      "url": "https://jobicy.com/jobs/170502-project-coordinator",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T11:32:35+00:00"
-    },
-    {
-      "title": "Product Operations Manager",
-      "company": "Binance",
-      "location": "Hong Kong",
-      "url": "https://jobicy.com/jobs/170499-product-operations-manager",
+      "title": "Technical Architect, D365 Finance & Operations",
+      "company": "Long View Systems",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/170882-technical-architect-d365-finance-operations",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-22T11:32:31+00:00"
+      "posted": "2026-12-23T13:08:59+00:00"
     },
     {
-      "title": "Customer Success Manager, Fixed-Term — Parental Leave Coverage",
-      "company": "ActiveCampaign",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/170489-customer-success-manager-fixed-term-parental-leave-coverage",
+      "title": "Lead Sales Operations Specialist",
+      "company": "Appfire",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/170879-lead-sales-operations-specialist",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T13:08:52+00:00"
+    },
+    {
+      "title": "Senior Manager, Payroll Operations",
+      "company": "Wrapbook",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/170876-senior-manager-payroll-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T13:08:07+00:00"
+    },
+    {
+      "title": "Solution Architect, D365 Finance & Operations",
+      "company": "Long View Systems",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/170875-solution-architect-d365-finance-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T13:08:05+00:00"
+    },
+    {
+      "title": "Senior Sales Operations & Compensation Manager",
+      "company": "Wrapbook",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/170866-senior-sales-operations-compensation-manager-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T13:06:57+00:00"
+    },
+    {
+      "title": "Customer Success Manager",
+      "company": "Appfire",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/170855-customer-success-manager-76",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-22T11:25:40+00:00"
+      "posted": "2026-12-23T13:06:00+00:00"
     },
     {
-      "title": "Director, Operations (Specialty Pharmacy)",
-      "company": "Shields Health Solutions",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170465-director-operations-specialty-pharmacy",
+      "title": "Manager, Customer Success - Property",
+      "company": "SOCi",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/170859-manager-customer-success-property-2",
       "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T13:05:53+00:00"
+    },
+    {
+      "title": "Sales Operations & CRM Specialist",
+      "company": "Circle of Greatness",
+      "location": "",
+      "url": "https://himalayas.app/companies/circle-of-greatness/jobs/sales-operations-crm-specialist?utm_source=api",
+      "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-22T11:17:25+00:00"
+      "posted": "1798044402"
+    },
+    {
+      "title": "Manager, AI Implementation (Firm Library & Integrations)",
+      "company": "Thomson Reuters",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
+      "source": "Remote OK",
+      "families": [
+        "implementation",
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T18:00:21+00:00"
     },
     {
       "title": "Incident and Security Operations Lead",
@@ -169,43 +206,6 @@
       ],
       "salary": "",
       "posted": "2026-12-19T00:40:07+00:00"
-    },
-    {
-      "title": "Director of AI Operations",
-      "company": "AppGate Cybersecurity, Inc.",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T07:40:06+00:00"
-    },
-    {
-      "title": "Customer Operations Executive (3-month FTC)",
-      "company": "Moneybox",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
-      "company": "Itility B.V.",
-      "location": "Werken op afstand",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
-      "source": "Arbeitnow",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -217,12 +217,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Remote OK",
@@ -232,7 +232,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 2
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
