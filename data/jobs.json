@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:59:18.582958+00:00",
+  "updated_at": "2026-12-24T00:21:41.571079+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,100 +14,40 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Technical Architect, D365 Finance & Operations",
-      "company": "Long View Systems",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/170882-technical-architect-d365-finance-operations",
+      "title": "Director, FP&A - Product & Operations",
+      "company": "iFIT",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170910-director-fp-a-product-operations",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-23T13:08:59+00:00"
+      "posted": "2026-12-23T17:31:59+00:00"
     },
     {
-      "title": "Lead Sales Operations Specialist",
-      "company": "Appfire",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/170879-lead-sales-operations-specialist",
+      "title": "Implementation Consultant, Audit",
+      "company": "Fieldguide",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/170899-implementation-consultant-audit-2",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-23T13:08:52+00:00"
+      "posted": "2026-12-23T16:27:15+00:00"
     },
     {
-      "title": "Senior Manager, Payroll Operations",
-      "company": "Wrapbook",
-      "location": "Canada,  USA",
-      "url": "https://jobicy.com/jobs/170876-senior-manager-payroll-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T13:08:07+00:00"
-    },
-    {
-      "title": "Solution Architect, D365 Finance & Operations",
-      "company": "Long View Systems",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/170875-solution-architect-d365-finance-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T13:08:05+00:00"
-    },
-    {
-      "title": "Senior Sales Operations & Compensation Manager",
-      "company": "Wrapbook",
-      "location": "Canada,  USA",
-      "url": "https://jobicy.com/jobs/170866-senior-sales-operations-compensation-manager-2",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T13:06:57+00:00"
-    },
-    {
-      "title": "Customer Success Manager",
-      "company": "Appfire",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/170855-customer-success-manager-76",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T13:06:00+00:00"
-    },
-    {
-      "title": "Manager, Customer Success - Property",
-      "company": "SOCi",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/170859-manager-customer-success-property-2",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T13:05:53+00:00"
-    },
-    {
-      "title": "Sales Operations & CRM Specialist",
-      "company": "Circle of Greatness",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Sprinto",
       "location": "",
-      "url": "https://himalayas.app/companies/circle-of-greatness/jobs/sales-operations-crm-specialist?utm_source=api",
+      "url": "https://himalayas.app/companies/sprinto/jobs/enterprise-customer-success-manager?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "1798044402"
+      "posted": "1798059882"
     },
     {
       "title": "Manager, AI Implementation (Firm Library & Integrations)",
@@ -184,28 +124,16 @@
       "posted": "2026-12-19T08:20:07+00:00"
     },
     {
-      "title": "IT & Compliance Operations Lead",
-      "company": "Ethena",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "source": "Remote OK",
+      "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
+      "company": "Imnoo AG",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
+      "source": "Arbeitnow",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "2026-12-19T02:20:08+00:00"
-    },
-    {
-      "title": "Project Coordinator",
-      "company": "VergeSense",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
-      "source": "Remote OK",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T00:40:07+00:00"
+      "posted": ""
     }
   ],
   "sources": [
@@ -217,7 +145,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 7
+      "matches": 2
     },
     {
       "source": "Himalayas",
@@ -227,12 +155,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 8
+      "matches": 6
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
