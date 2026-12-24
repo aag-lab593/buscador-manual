@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:21:41.571079+00:00",
+  "updated_at": "2026-12-24T18:44:05.036743+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,40 +14,114 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Director, FP&A - Product & Operations",
-      "company": "iFIT",
+      "title": "Senior Platform Operations Coordinator, Ads Marketplace",
+      "company": "Life360",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/170910-director-fp-a-product-operations",
+      "url": "https://jobicy.com/jobs/171216-senior-platform-operations-coordinator-ads-marketplace",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-23T17:31:59+00:00"
+      "posted": "2026-12-24T15:11:16+00:00"
     },
     {
-      "title": "Implementation Consultant, Audit",
-      "company": "Fieldguide",
+      "title": "Shift Operations Coordinator - US Remote",
+      "company": "PerfectServe",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/170899-implementation-consultant-audit-2",
+      "url": "https://jobicy.com/jobs/171211-shift-operations-coordinator-us-remote",
       "source": "Jobicy",
       "families": [
-        "implementation"
+        "operations"
       ],
       "salary": "",
-      "posted": "2026-12-23T16:27:15+00:00"
+      "posted": "2026-12-24T15:10:50+00:00"
     },
     {
-      "title": "Enterprise Customer Success Manager",
-      "company": "Sprinto",
+      "title": "People Operations Manager",
+      "company": "Juniper Square",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171206-people-operations-manager-5",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T15:10:45+00:00"
+    },
+    {
+      "title": "Senior Manager, Operations Technology",
+      "company": "Aypa Power",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171177-senior-manager-operations-technology",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T13:11:18+00:00"
+    },
+    {
+      "title": "Director, DevSecOps and Security Operations",
+      "company": "Baker Tilly",
       "location": "",
-      "url": "https://himalayas.app/companies/sprinto/jobs/enterprise-customer-success-manager?utm_source=api",
+      "url": "https://himalayas.app/companies/bakertilly/jobs/director-devsecops-and-security-operations?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1798132071"
+    },
+    {
+      "title": "Preview Broker Senior Customer Success Manager",
+      "company": "Zillow",
+      "location": "",
+      "url": "https://himalayas.app/companies/zillow/jobs/preview-broker-senior-customer-success-manager?utm_source=api",
       "source": "Himalayas",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1798059882"
+      "posted": "1798131922"
+    },
+    {
+      "title": "Senior People Operations Specialist",
+      "company": "Model N",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "source": "Remote OK",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T18:20:20+00:00"
+    },
+    {
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "company": "Hugging Face",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T16:00:32+00:00"
+    },
+    {
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "company": "CrowdStrike",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "source": "Remote OK",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T04:40:22+00:00"
     },
     {
       "title": "Manager, AI Implementation (Firm Library & Integrations)",
@@ -87,41 +161,16 @@
       "posted": "2026-12-21T04:40:09+00:00"
     },
     {
-      "title": "Onboarding Engineer - MEXICO",
-      "company": "CDW",
-      "location": "North America",
-      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-      "source": "Remote OK",
+      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "source": "Arbeitnow",
       "families": [
-        "implementation"
+        "ai"
       ],
       "salary": "",
-      "posted": "2026-12-19T10:20:08+00:00"
-    },
-    {
-      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T09:20:07+00:00"
-    },
-    {
-      "title": "People Operations Lead",
-      "company": "HighLevel",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
-      "source": "Remote OK",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T08:20:07+00:00"
+      "posted": ""
     },
     {
       "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
@@ -145,12 +194,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Remote OK",
@@ -160,7 +209,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
