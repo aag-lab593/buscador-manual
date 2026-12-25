@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:44:05.036743+00:00",
+  "updated_at": "2026-12-25T00:14:55.952284+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,77 +14,52 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Senior Platform Operations Coordinator, Ads Marketplace",
-      "company": "Life360",
+      "title": "Product Operations Manager",
+      "company": "Playlab",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/171216-senior-platform-operations-coordinator-ads-marketplace",
+      "url": "https://jobicy.com/jobs/171292-product-operations-manager-3",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-24T15:11:16+00:00"
+      "posted": "2026-12-24T21:11:27+00:00"
     },
     {
-      "title": "Shift Operations Coordinator - US Remote",
-      "company": "PerfectServe",
+      "title": "Sales Operations Manager- Renewals, Up Sell and Cancellations",
+      "company": "Tekion",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/171211-shift-operations-coordinator-us-remote",
+      "url": "https://jobicy.com/jobs/171286-sales-operations-manager-renewals-up-sell-and-cancellations",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-24T15:10:50+00:00"
+      "posted": "2026-12-24T21:11:04+00:00"
     },
     {
-      "title": "People Operations Manager",
-      "company": "Juniper Square",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171206-people-operations-manager-5",
+      "title": "Implementation Consultant",
+      "company": "UpGuard",
+      "location": "Germany,  Ireland,  UK",
+      "url": "https://jobicy.com/jobs/171243-implementation-consultant-7",
       "source": "Jobicy",
       "families": [
-        "operations",
-        "people"
+        "implementation"
       ],
       "salary": "",
-      "posted": "2026-12-24T15:10:45+00:00"
+      "posted": "2026-12-24T18:10:42+00:00"
     },
     {
-      "title": "Senior Manager, Operations Technology",
-      "company": "Aypa Power",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171177-senior-manager-operations-technology",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T13:11:18+00:00"
-    },
-    {
-      "title": "Director, DevSecOps and Security Operations",
-      "company": "Baker Tilly",
+      "title": "Senior Customer Success Manager",
+      "company": "Flexera",
       "location": "",
-      "url": "https://himalayas.app/companies/bakertilly/jobs/director-devsecops-and-security-operations?utm_source=api",
-      "source": "Himalayas",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "1798132071"
-    },
-    {
-      "title": "Preview Broker Senior Customer Success Manager",
-      "company": "Zillow",
-      "location": "",
-      "url": "https://himalayas.app/companies/zillow/jobs/preview-broker-senior-customer-success-manager?utm_source=api",
+      "url": "https://himalayas.app/companies/flexera/jobs/senior-customer-success-manager-1631182197?utm_source=api",
       "source": "Himalayas",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1798131922"
+      "posted": "1798146370"
     },
     {
       "title": "Senior People Operations Specialist",
@@ -171,18 +146,6 @@
       ],
       "salary": "",
       "posted": ""
-    },
-    {
-      "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
-      "company": "Imnoo AG",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
-      "source": "Arbeitnow",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -194,12 +157,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
@@ -209,7 +172,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
