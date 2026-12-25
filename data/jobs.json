@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:14:55.952284+00:00",
+  "updated_at": "2026-12-25T18:43:05.686114+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,76 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Product Operations Manager",
-      "company": "Playlab",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171292-product-operations-manager-3",
+      "title": "Director, Global Customer Support (Remote Eligible - Costa Rica)",
+      "company": "Smartsheet",
+      "location": "Costa Rica",
+      "url": "https://jobicy.com/jobs/171543-director-global-customer-support-remote-eligible-costa-rica",
       "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T21:11:27+00:00"
-    },
-    {
-      "title": "Sales Operations Manager- Renewals, Up Sell and Cancellations",
-      "company": "Tekion",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171286-sales-operations-manager-renewals-up-sell-and-cancellations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T21:11:04+00:00"
-    },
-    {
-      "title": "Implementation Consultant",
-      "company": "UpGuard",
-      "location": "Germany,  Ireland,  UK",
-      "url": "https://jobicy.com/jobs/171243-implementation-consultant-7",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T18:10:42+00:00"
-    },
-    {
-      "title": "Senior Customer Success Manager",
-      "company": "Flexera",
-      "location": "",
-      "url": "https://himalayas.app/companies/flexera/jobs/senior-customer-success-manager-1631182197?utm_source=api",
-      "source": "Himalayas",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1798146370"
+      "posted": "2026-12-25T14:21:57+00:00"
+    },
+    {
+      "title": "Network Automation Engineer, GPU Cloud Infrastructure",
+      "company": "Corvex",
+      "location": "",
+      "url": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "1798217892"
+    },
+    {
+      "title": "RPA-CoPilot Automation Developer and Support Engineer",
+      "company": "Parexel",
+      "location": "",
+      "url": "https://himalayas.app/companies/parexel/jobs/rpa-copilot-automation-developer-and-support-engineer?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "1798217592"
+    },
+    {
+      "title": "V101 - Legal Executive Assistant",
+      "company": "Job Duck",
+      "location": "",
+      "url": "https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-7310803501?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "executive"
+      ],
+      "salary": "",
+      "posted": "1798217383"
+    },
+    {
+      "title": "Order Operations Analyst",
+      "company": "Juniper Square",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T04:20:21+00:00"
+    },
+    {
+      "title": "Outdoor Data Operations Contractor",
+      "company": "AllTrails",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T03:40:21+00:00"
     },
     {
       "title": "Senior People Operations Specialist",
@@ -124,25 +148,14 @@
       "posted": "2026-12-22T00:20:06+00:00"
     },
     {
-      "title": "Sr. Automation QA Engineer",
-      "company": "Thomson Reuters",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "source": "Remote OK",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T04:40:09+00:00"
-    },
-    {
-      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-      "company": "Camunda",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
+      "company": "teccle group GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
       "source": "Arbeitnow",
       "families": [
-        "ai"
+        "operations",
+        "people"
       ],
       "salary": "",
       "posted": ""
@@ -157,17 +170,17 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 3
     },
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Arbeitnow",
