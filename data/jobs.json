@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:43:05.686114+00:00",
+  "updated_at": "2026-12-25T23:59:20.042358+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,64 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Director, Global Customer Support (Remote Eligible - Costa Rica)",
-      "company": "Smartsheet",
-      "location": "Costa Rica",
-      "url": "https://jobicy.com/jobs/171543-director-global-customer-support-remote-eligible-costa-rica",
+      "title": "Customer Success Manager, National Accounts (Western region)",
+      "company": "Kontakt.io",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171619-customer-success-manager-national-accounts-western-region",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-25T14:21:57+00:00"
+      "posted": "2026-12-25T19:21:07+00:00"
     },
     {
-      "title": "Network Automation Engineer, GPU Cloud Infrastructure",
-      "company": "Corvex",
-      "location": "",
-      "url": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure?utm_source=api",
-      "source": "Himalayas",
+      "title": "Clinical Operations Lead",
+      "company": "Alimentiv",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171612-clinical-operations-lead-3",
+      "source": "Jobicy",
       "families": [
-        "ai"
+        "operations"
       ],
       "salary": "",
-      "posted": "1798217892"
+      "posted": "2026-12-25T19:20:57+00:00"
     },
     {
-      "title": "RPA-CoPilot Automation Developer and Support Engineer",
-      "company": "Parexel",
-      "location": "",
-      "url": "https://himalayas.app/companies/parexel/jobs/rpa-copilot-automation-developer-and-support-engineer?utm_source=api",
-      "source": "Himalayas",
+      "title": "Onboarding Project Manager - Acute Care",
+      "company": "Regard",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171595-onboarding-project-manager-acute-care",
+      "source": "Jobicy",
       "families": [
-        "ai"
+        "implementation"
       ],
       "salary": "",
-      "posted": "1798217592"
+      "posted": "2026-12-25T17:21:09+00:00"
     },
     {
-      "title": "V101 - Legal Executive Assistant",
-      "company": "Job Duck",
-      "location": "",
-      "url": "https://himalayas.app/companies/job-duck/jobs/v101-legal-executive-assistant-7310803501?utm_source=api",
-      "source": "Himalayas",
+      "title": "Onboarding Specialist (Remote - Mexico)",
+      "company": "Housecall Pro",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/171594-onboarding-specialist-remote-mexico-2",
+      "source": "Jobicy",
       "families": [
-        "executive"
+        "implementation"
       ],
       "salary": "",
-      "posted": "1798217383"
+      "posted": "2026-12-25T17:21:07+00:00"
+    },
+    {
+      "title": "Cornerstone HCM Implementation Consultant",
+      "company": "eSkillz Corp",
+      "location": "",
+      "url": "https://himalayas.app/companies/eskillz-corp/jobs/cornerstone-hcm-implementation-consultant?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "1798232364"
     },
     {
       "title": "Order Operations Analyst",
@@ -146,19 +158,6 @@
       ],
       "salary": "",
       "posted": "2026-12-22T00:20:06+00:00"
-    },
-    {
-      "title": "Senior People Operations Manager (all genders) – befristet auf 2 Jahre",
-      "company": "teccle group GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-217345",
-      "source": "Arbeitnow",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -170,12 +169,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 4
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "source": "Remote OK",
@@ -185,7 +184,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
