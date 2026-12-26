@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:40:09.755329+00:00",
+  "updated_at": "2026-12-26T23:40:05.164902+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,29 +14,16 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "People Operations Partner",
-      "company": "Playson",
-      "location": "Europe",
-      "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T12:36:00+00:00"
-    },
-    {
-      "title": "New Member Onboarding Specialist - Remote",
-      "company": "AO Central",
+      "title": "Full-Time Leasing Operations Lead",
+      "company": "Elevate Rentals",
       "location": "",
-      "url": "https://himalayas.app/companies/ao-central/jobs/new-member-onboarding-specialist-remote?utm_source=api",
+      "url": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "implementation"
+        "operations"
       ],
       "salary": "",
-      "posted": "1798289166"
+      "posted": "1798317646"
     },
     {
       "title": "Order Operations Analyst",
@@ -123,6 +110,18 @@
       ],
       "salary": "",
       "posted": "2026-12-22T00:20:06+00:00"
+    },
+    {
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "source": "Arbeitnow",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -134,7 +133,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Himalayas",
@@ -149,7 +148,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
