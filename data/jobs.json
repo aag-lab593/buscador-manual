@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:59:20.042358+00:00",
+  "updated_at": "2026-12-26T17:40:09.755329+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,64 +14,29 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Customer Success Manager, National Accounts (Western region)",
-      "company": "Kontakt.io",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171619-customer-success-manager-national-accounts-western-region",
+      "title": "People Operations Partner",
+      "company": "Playson",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "operations",
+        "people"
       ],
       "salary": "",
-      "posted": "2026-12-25T19:21:07+00:00"
+      "posted": "2026-12-26T12:36:00+00:00"
     },
     {
-      "title": "Clinical Operations Lead",
-      "company": "Alimentiv",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171612-clinical-operations-lead-3",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T19:20:57+00:00"
-    },
-    {
-      "title": "Onboarding Project Manager - Acute Care",
-      "company": "Regard",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/171595-onboarding-project-manager-acute-care",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T17:21:09+00:00"
-    },
-    {
-      "title": "Onboarding Specialist (Remote - Mexico)",
-      "company": "Housecall Pro",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/171594-onboarding-specialist-remote-mexico-2",
-      "source": "Jobicy",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T17:21:07+00:00"
-    },
-    {
-      "title": "Cornerstone HCM Implementation Consultant",
-      "company": "eSkillz Corp",
+      "title": "New Member Onboarding Specialist - Remote",
+      "company": "AO Central",
       "location": "",
-      "url": "https://himalayas.app/companies/eskillz-corp/jobs/cornerstone-hcm-implementation-consultant?utm_source=api",
+      "url": "https://himalayas.app/companies/ao-central/jobs/new-member-onboarding-specialist-remote?utm_source=api",
       "source": "Himalayas",
       "families": [
         "implementation"
       ],
       "salary": "",
-      "posted": "1798232364"
+      "posted": "1798289166"
     },
     {
       "title": "Order Operations Analyst",
@@ -169,7 +134,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 1
     },
     {
       "source": "Himalayas",
