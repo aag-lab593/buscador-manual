@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:40:05.164902+00:00",
+  "updated_at": "2026-12-27T18:04:28.113921+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,16 +14,127 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Full-Time Leasing Operations Lead",
-      "company": "Elevate Rentals",
+      "title": "Capacity Deployment Lead - Data Center Operations",
+      "company": "Anthropic",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T14:36:04+00:00"
+    },
+    {
+      "title": "Field Operations Team Lead",
+      "company": "Halter",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T12:46:44+00:00"
+    },
+    {
+      "title": "AI Engineer, Customer Experience",
+      "company": "Boulevard",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T11:30:51+00:00"
+    },
+    {
+      "title": "Senior Automation & Process Specialist (pooling)",
+      "company": "Thumbtack",
+      "location": "Philippines",
+      "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T10:48:04+00:00"
+    },
+    {
+      "title": "HR Operations Executive",
+      "company": "BJAK",
+      "location": "Singapore",
+      "url": "https://jobicy.com/jobs/172141-hr-operations-executive",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T10:40:52+00:00"
+    },
+    {
+      "title": "People Operations Coordinator",
+      "company": "BJAK",
+      "location": "China",
+      "url": "https://jobicy.com/jobs/172140-people-operations-coordinator-2",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T10:40:50+00:00"
+    },
+    {
+      "title": "People Operations Associate - Regional",
+      "company": "BJAK",
+      "location": "China",
+      "url": "https://jobicy.com/jobs/172139-people-operations-associate-regional",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T10:40:30+00:00"
+    },
+    {
+      "title": "People Operations Specialist - Regional",
+      "company": "BJAK",
+      "location": "Hong Kong",
+      "url": "https://jobicy.com/jobs/172138-people-operations-specialist-regional",
+      "source": "Jobicy",
+      "families": [
+        "operations",
+        "people"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T10:40:28+00:00"
+    },
+    {
+      "title": "E-commerce Marketplace Manager – Growth & Operations",
+      "company": "Resourceful Talent Group",
       "location": "",
-      "url": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead?utm_source=api",
+      "url": "https://himalayas.app/companies/resourceful-talent-group/jobs/e-commerce-marketplace-manager-growth-operations?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798317646"
+      "posted": "1798381559"
+    },
+    {
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T01:00:22+00:00"
     },
     {
       "title": "Order Operations Analyst",
@@ -112,13 +223,13 @@
       "posted": "2026-12-22T00:20:06+00:00"
     },
     {
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
       "source": "Arbeitnow",
       "families": [
-        "operations"
+        "implementation"
       ],
       "salary": "",
       "posted": ""
@@ -133,7 +244,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 0
+      "matches": 8
     },
     {
       "source": "Himalayas",
@@ -143,7 +254,7 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Arbeitnow",
