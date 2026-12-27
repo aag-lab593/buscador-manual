@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:04:28.113921+00:00",
+  "updated_at": "2026-12-27T23:53:28.660285+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,103 +14,53 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Capacity Deployment Lead - Data Center Operations",
-      "company": "Anthropic",
+      "title": "Customer Success Manager, East",
+      "company": "Algolia",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T14:36:04+00:00"
-    },
-    {
-      "title": "Field Operations Team Lead",
-      "company": "Halter",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T12:46:44+00:00"
-    },
-    {
-      "title": "AI Engineer, Customer Experience",
-      "company": "Boulevard",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+      "url": "https://jobicy.com/jobs/172262-customer-success-manager-east-2",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-27T11:30:51+00:00"
+      "posted": "2026-12-27T19:45:57+00:00"
     },
     {
-      "title": "Senior Automation & Process Specialist (pooling)",
-      "company": "Thumbtack",
-      "location": "Philippines",
-      "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
-      "source": "Jobicy",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T10:48:04+00:00"
-    },
-    {
-      "title": "HR Operations Executive",
-      "company": "BJAK",
-      "location": "Singapore",
-      "url": "https://jobicy.com/jobs/172141-hr-operations-executive",
+      "title": "Payroll & Benefits Operations Manager",
+      "company": "GOAT Group",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172261-payroll-benefits-operations-manager",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-27T10:40:52+00:00"
+      "posted": "2026-12-27T19:45:56+00:00"
     },
     {
-      "title": "People Operations Coordinator",
-      "company": "BJAK",
-      "location": "China",
-      "url": "https://jobicy.com/jobs/172140-people-operations-coordinator-2",
+      "title": "Customer Success Architect",
+      "company": "GitLab",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172226-customer-success-architect-4",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T16:36:28+00:00"
+    },
+    {
+      "title": "Business Operations Lead",
+      "company": "ŌURA",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172225-business-operations-lead",
       "source": "Jobicy",
       "families": [
         "operations",
-        "people"
+        "business"
       ],
       "salary": "",
-      "posted": "2026-12-27T10:40:50+00:00"
-    },
-    {
-      "title": "People Operations Associate - Regional",
-      "company": "BJAK",
-      "location": "China",
-      "url": "https://jobicy.com/jobs/172139-people-operations-associate-regional",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T10:40:30+00:00"
-    },
-    {
-      "title": "People Operations Specialist - Regional",
-      "company": "BJAK",
-      "location": "Hong Kong",
-      "url": "https://jobicy.com/jobs/172138-people-operations-specialist-regional",
-      "source": "Jobicy",
-      "families": [
-        "operations",
-        "people"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T10:40:28+00:00"
+      "posted": "2026-12-27T16:36:04+00:00"
     },
     {
       "title": "E-commerce Marketplace Manager – Growth & Operations",
@@ -221,18 +171,6 @@
       ],
       "salary": "",
       "posted": "2026-12-22T00:20:06+00:00"
-    },
-    {
-      "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
-      "source": "Arbeitnow",
-      "families": [
-        "implementation"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -244,7 +182,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 8
+      "matches": 4
     },
     {
       "source": "Himalayas",
@@ -259,7 +197,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
