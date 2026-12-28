@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:53:28.660285+00:00",
+  "updated_at": "2026-12-28T22:28:00.695557+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,65 +14,28 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Customer Success Manager, East",
-      "company": "Algolia",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172262-customer-success-manager-east-2",
+      "title": "Senior Business Analyst - Freelance",
+      "company": "Lingaro",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172501-senior-business-analyst-freelance",
       "source": "Jobicy",
       "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T19:45:57+00:00"
-    },
-    {
-      "title": "Payroll & Benefits Operations Manager",
-      "company": "GOAT Group",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172261-payroll-benefits-operations-manager",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T19:45:56+00:00"
-    },
-    {
-      "title": "Customer Success Architect",
-      "company": "GitLab",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172226-customer-success-architect-4",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T16:36:28+00:00"
-    },
-    {
-      "title": "Business Operations Lead",
-      "company": "ŌURA",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172225-business-operations-lead",
-      "source": "Jobicy",
-      "families": [
-        "operations",
         "business"
       ],
       "salary": "",
-      "posted": "2026-12-27T16:36:04+00:00"
+      "posted": "2026-12-28T15:27:24+00:00"
     },
     {
-      "title": "E-commerce Marketplace Manager – Growth & Operations",
-      "company": "Resourceful Talent Group",
+      "title": "Operations & Delivery Manager",
+      "company": "Remote Office",
       "location": "",
-      "url": "https://himalayas.app/companies/resourceful-talent-group/jobs/e-commerce-marketplace-manager-growth-operations?utm_source=api",
+      "url": "https://himalayas.app/companies/remote-office/jobs/operations-delivery-manager?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798381559"
+      "posted": "1798495397"
     },
     {
       "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
@@ -171,6 +134,30 @@
       ],
       "salary": "",
       "posted": "2026-12-22T00:20:06+00:00"
+    },
+    {
+      "title": "Legal Operations Lead",
+      "company": "ElevenLabs",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-legal-operations-lead-196022",
+      "source": "Arbeitnow",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "Head of Operations / Operative Leitung (m/w/d)",
+      "company": "Impian GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/impian-gmbh/head-of-operations-operative-leitung-berlin-328737",
+      "source": "Arbeitnow",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -182,7 +169,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 4
+      "matches": 1
     },
     {
       "source": "Himalayas",
@@ -197,7 +184,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
