@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:28:00.695557+00:00",
+  "updated_at": "2026-12-29T19:57:30.735091+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,28 +14,65 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Senior Business Analyst - Freelance",
-      "company": "Lingaro",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/172501-senior-business-analyst-freelance",
+      "title": "Business Operations",
+      "company": "Teramind",
+      "location": "Bulgaria",
+      "url": "https://jobicy.com/jobs/173173-business-operations",
       "source": "Jobicy",
       "families": [
+        "operations",
         "business"
       ],
       "salary": "",
-      "posted": "2026-12-28T15:27:24+00:00"
+      "posted": "2026-12-29T16:50:47+00:00"
     },
     {
-      "title": "Operations & Delivery Manager",
-      "company": "Remote Office",
-      "location": "",
-      "url": "https://himalayas.app/companies/remote-office/jobs/operations-delivery-manager?utm_source=api",
-      "source": "Himalayas",
+      "title": "Customer Success Manager - Nordic Speaker",
+      "company": "Instructure",
+      "location": "Sweden",
+      "url": "https://jobicy.com/jobs/173170-customer-success-manager-nordic-speaker-2",
+      "source": "Jobicy",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "1798495397"
+      "posted": "2026-12-29T16:16:03+00:00"
+    },
+    {
+      "title": "Customer Success Manager",
+      "company": "ACI Worldwide",
+      "location": "",
+      "url": "https://himalayas.app/companies/aci-worldwide/jobs/customer-success-manager?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "1798563917"
+    },
+    {
+      "title": "Manager, Agent Onboarding - Remote",
+      "company": "Working Solutions",
+      "location": "",
+      "url": "https://himalayas.app/companies/workingsolutions/jobs/manager-agent-onboarding-remote?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "implementation"
+      ],
+      "salary": "",
+      "posted": "1798563578"
+    },
+    {
+      "title": "Customer Experience Manager",
+      "company": "Protective Life",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+      "source": "Remote OK",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T15:20:15+00:00"
     },
     {
       "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
@@ -122,42 +159,6 @@
       ],
       "salary": "",
       "posted": "2026-12-22T18:00:21+00:00"
-    },
-    {
-      "title": "Incident and Security Operations Lead",
-      "company": "Xsolla",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
-      "source": "Remote OK",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T00:20:06+00:00"
-    },
-    {
-      "title": "Legal Operations Lead",
-      "company": "ElevenLabs",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-legal-operations-lead-196022",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": ""
-    },
-    {
-      "title": "Head of Operations / Operative Leitung (m/w/d)",
-      "company": "Impian GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/impian-gmbh/head-of-operations-operative-leitung-berlin-328737",
-      "source": "Arbeitnow",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -169,12 +170,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Remote OK",
@@ -184,7 +185,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 2
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
