@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:20:13.953862+00:00",
+  "updated_at": "2026-12-30T19:31:47.380436+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,100 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Manager, Recruiting Operations",
-      "company": "Kong Inc.",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/173226-manager-recruiting-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T20:17:49+00:00"
-    },
-    {
-      "title": "Engagement Manager, Customer Success",
-      "company": "Nash",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Proof",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/173206-engagement-manager-customer-success-2",
+      "url": "https://jobicy.com/jobs/173487-enterprise-customer-success-manager",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-29T18:35:36+00:00"
+      "posted": "2026-12-30T13:22:25+00:00"
     },
     {
-      "title": "Customer Success Manager, APAC",
-      "company": "nemetschek",
-      "location": "",
-      "url": "https://himalayas.app/companies/nemetschek/jobs/customer-success-manager-apac?utm_source=api",
-      "source": "Himalayas",
+      "title": "Senior Manager, AI Transformation (HR & Operations)",
+      "company": "1Password",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/173481-senior-manager-ai-transformation-hr-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T13:21:39+00:00"
+    },
+    {
+      "title": "Director, Channel Operations",
+      "company": "1Password",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/173475-director-channel-operations",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T13:21:30+00:00"
+    },
+    {
+      "title": "Software Engineer, Automation and Integrations (Legal Technology)",
+      "company": "BetterUp",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
+      "source": "Jobicy",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T11:16:14+00:00"
+    },
+    {
+      "title": "Senior Security Operations Engineer",
+      "company": "BetterUp",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T11:16:09+00:00"
+    },
+    {
+      "title": "Senior Manager, Customer Success",
+      "company": "Twilio",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
+      "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "1798578857"
+      "posted": "2026-12-30T10:26:54+00:00"
     },
     {
-      "title": "Senior Project Manager – Field Operations",
-      "company": "AZURREO",
+      "title": "VP, Medical Operations",
+      "company": "MD Integrations",
       "location": "",
-      "url": "https://himalayas.app/companies/azurreo/jobs/senior-project-manager-field-operations-1185357746?utm_source=api",
+      "url": "https://himalayas.app/companies/md-integrations/jobs/vp-medical-operations?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798578339"
+      "posted": "1798650056"
+    },
+    {
+      "title": "Advertising Operations Associate",
+      "company": "Rithum",
+      "location": "",
+      "url": "https://himalayas.app/companies/rithum/jobs/advertising-operations-associate?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "1798649475"
     },
     {
       "title": "Customer Experience Manager",
@@ -158,6 +206,30 @@
       ],
       "salary": "",
       "posted": "2026-12-22T18:00:21+00:00"
+    },
+    {
+      "title": "Customer Success Manager (m/w/d)",
+      "company": "bamtoo GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/customer-success-manager-berlin-158770",
+      "source": "Arbeitnow",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": ""
+    },
+    {
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "source": "Arbeitnow",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -169,7 +241,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 6
     },
     {
       "source": "Himalayas",
@@ -184,7 +256,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 2
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
