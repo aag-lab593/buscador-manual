@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:31:47.380436+00:00",
+  "updated_at": "2026-12-31T01:02:50.829914+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,100 +14,88 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Enterprise Customer Success Manager",
-      "company": "Proof",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/173487-enterprise-customer-success-manager",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T13:22:25+00:00"
-    },
-    {
-      "title": "Senior Manager, AI Transformation (HR & Operations)",
-      "company": "1Password",
-      "location": "Canada,  USA",
-      "url": "https://jobicy.com/jobs/173481-senior-manager-ai-transformation-hr-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T13:21:39+00:00"
-    },
-    {
-      "title": "Director, Channel Operations",
-      "company": "1Password",
-      "location": "Canada,  USA",
-      "url": "https://jobicy.com/jobs/173475-director-channel-operations",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T13:21:30+00:00"
-    },
-    {
-      "title": "Software Engineer, Automation and Integrations (Legal Technology)",
-      "company": "BetterUp",
+      "title": "Director, Customer Success",
+      "company": "HighlightTA",
       "location": "Canada",
-      "url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
-      "source": "Jobicy",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T11:16:14+00:00"
-    },
-    {
-      "title": "Senior Security Operations Engineer",
-      "company": "BetterUp",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T11:16:09+00:00"
-    },
-    {
-      "title": "Senior Manager, Customer Success",
-      "company": "Twilio",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
+      "url": "https://jobicy.com/jobs/173593-director-customer-success",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-30T10:26:54+00:00"
+      "posted": "2026-12-30T21:42:48+00:00"
     },
     {
-      "title": "VP, Medical Operations",
-      "company": "MD Integrations",
+      "title": "Director, GTM Operations & Architecture",
+      "company": "Maven Clinic",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173590-director-gtm-operations-architecture-2",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T21:42:28+00:00"
+    },
+    {
+      "title": "Customer Support Specialist",
+      "company": "HighlightTA",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173586-customer-support-specialist",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T21:41:56+00:00"
+    },
+    {
+      "title": "Revenue Strategy & Operations Senior Manager – Planning & Analytics",
+      "company": "Dandy",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/173572-revenue-strategy-operations-senior-manager-planning-analytics",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T21:13:04+00:00"
+    },
+    {
+      "title": "Senior Client Success Manager, Navan Premier",
+      "company": "TripActions",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173541-senior-client-success-manager-navan-premier",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T17:22:38+00:00"
+    },
+    {
+      "title": "Senior Lead, Finance and Operations",
+      "company": "The AI Education Project",
       "location": "",
-      "url": "https://himalayas.app/companies/md-integrations/jobs/vp-medical-operations?utm_source=api",
+      "url": "https://himalayas.app/companies/the-ai-education-project/jobs/senior-lead-finance-and-operations?utm_source=api",
       "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798650056"
+      "posted": "1798664643"
     },
     {
-      "title": "Advertising Operations Associate",
-      "company": "Rithum",
+      "title": "Customer Support Representative with French (Romania, full remote) (Bucharest-WS",
+      "company": "Wipro Limited",
       "location": "",
-      "url": "https://himalayas.app/companies/rithum/jobs/advertising-operations-associate?utm_source=api",
+      "url": "https://himalayas.app/companies/wipro-limited/jobs/customer-support-representative-with-french-romania-full-remote-bucharest-ws?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "operations"
+        "customer"
       ],
       "salary": "",
-      "posted": "1798649475"
+      "posted": "1798664321"
     },
     {
       "title": "Customer Experience Manager",
@@ -241,7 +229,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas",
