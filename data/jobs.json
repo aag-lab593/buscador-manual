@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:23:54.294240+00:00",
+  "updated_at": "2027-01-01T19:52:11.246732+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,88 +14,52 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Revenue Operations Engineer",
-      "company": "DeleteMe",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/174048-revenue-operations-engineer",
+      "title": "Lead Business Analyst – Freelance",
+      "company": "Lingaro",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/174307-lead-business-analyst-freelance",
       "source": "Jobicy",
       "families": [
-        "operations"
+        "business"
       ],
       "salary": "",
-      "posted": "2026-12-31T22:11:37+00:00"
+      "posted": "2027-01-01T15:39:11+00:00"
     },
     {
-      "title": "Customer Support Specialist",
-      "company": "Everway",
+      "title": "Director, Human Resources Business Partnerships",
+      "company": "CannonDesign",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/174041-customer-support-specialist-2",
+      "url": "https://jobicy.com/jobs/174243-director-human-resources-business-partnerships",
       "source": "Jobicy",
       "families": [
-        "customer"
+        "people"
       ],
       "salary": "",
-      "posted": "2026-12-31T22:11:28+00:00"
+      "posted": "2027-01-01T14:07:16+00:00"
     },
     {
-      "title": "Regulatory Operations Coordinator",
-      "company": "Inizio Evoke",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/174019-regulatory-operations-coordinator",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-31T20:11:58+00:00"
-    },
-    {
-      "title": "Client Operations Specialist",
-      "company": "iSpot",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/174016-client-operations-specialist-2",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-31T20:11:54+00:00"
-    },
-    {
-      "title": "Director of Customer Success",
-      "company": "Afresh",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/173953-director-of-customer-success",
-      "source": "Jobicy",
-      "families": [
-        "customer"
-      ],
-      "salary": "",
-      "posted": "2026-12-31T18:06:55+00:00"
-    },
-    {
-      "title": "Manager, Clinical Stewardship Operations (RN)",
-      "company": "Twin Health",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/173950-manager-clinical-stewardship-operations-rn",
-      "source": "Jobicy",
-      "families": [
-        "operations"
-      ],
-      "salary": "",
-      "posted": "2026-12-31T18:06:22+00:00"
-    },
-    {
-      "title": "Senior Executive Assistant",
-      "company": "Ensemble Health Partners",
+      "title": "Home Services Operations Manager",
+      "company": "Welbe Health",
       "location": "",
-      "url": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-executive-assistant?utm_source=api",
+      "url": "https://himalayas.app/companies/welbe-health/jobs/home-services-operations-manager?utm_source=api",
       "source": "Himalayas",
       "families": [
-        "executive"
+        "operations"
       ],
       "salary": "",
-      "posted": "1798750419"
+      "posted": "1798823017"
+    },
+    {
+      "title": "Sr. Manager, Core Operations",
+      "company": "Samsara",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+      "source": "Remote OK",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T05:32:09+00:00"
     },
     {
       "title": "Customer Experience Manager",
@@ -169,6 +133,18 @@
       ],
       "salary": "",
       "posted": "2026-12-23T16:00:32+00:00"
+    },
+    {
+      "title": "Senior QA Manager Automation & AI - Fully Remote",
+      "company": "SOFTGAMES",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "source": "Arbeitnow",
+      "families": [
+        "ai"
+      ],
+      "salary": "",
+      "posted": ""
     }
   ],
   "sources": [
@@ -180,7 +156,7 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 6
+      "matches": 2
     },
     {
       "source": "Himalayas",
@@ -190,12 +166,12 @@
     {
       "source": "Remote OK",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
