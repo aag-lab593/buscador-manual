@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:50:34.834750+00:00",
+  "updated_at": "2027-01-01T01:23:54.294240+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,52 +14,88 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Senior Provider Operations Manager",
-      "company": "Maven Clinic",
+      "title": "Revenue Operations Engineer",
+      "company": "DeleteMe",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/173875-senior-provider-operations-manager",
+      "url": "https://jobicy.com/jobs/174048-revenue-operations-engineer",
       "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "2026-12-31T14:02:15+00:00"
+      "posted": "2026-12-31T22:11:37+00:00"
     },
     {
-      "title": "Senior Client Success Manager",
-      "company": "Maven Clinic",
+      "title": "Customer Support Specialist",
+      "company": "Everway",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/173860-senior-client-success-manager",
+      "url": "https://jobicy.com/jobs/174041-customer-support-specialist-2",
       "source": "Jobicy",
       "families": [
         "customer"
       ],
       "salary": "",
-      "posted": "2026-12-31T14:00:48+00:00"
+      "posted": "2026-12-31T22:11:28+00:00"
     },
     {
-      "title": "Ecommerce Operations Specialist (Eastern Europe)",
-      "company": "Talent Hackers",
-      "location": "",
-      "url": "https://himalayas.app/companies/trytalenthackers/jobs/ecommerce-operations-specialist-eastern-europe?utm_source=api",
-      "source": "Himalayas",
+      "title": "Regulatory Operations Coordinator",
+      "company": "Inizio Evoke",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174019-regulatory-operations-coordinator",
+      "source": "Jobicy",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798736486"
+      "posted": "2026-12-31T20:11:58+00:00"
     },
     {
-      "title": "Healthcare Compliance Onboarding Specialist",
-      "company": "SnappyCX",
-      "location": "",
-      "url": "https://himalayas.app/companies/snappycx/jobs/healthcare-compliance-onboarding-specialist-9546663767?utm_source=api",
-      "source": "Himalayas",
+      "title": "Client Operations Specialist",
+      "company": "iSpot",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174016-client-operations-specialist-2",
+      "source": "Jobicy",
       "families": [
-        "implementation"
+        "operations"
       ],
       "salary": "",
-      "posted": "1798736226"
+      "posted": "2026-12-31T20:11:54+00:00"
+    },
+    {
+      "title": "Director of Customer Success",
+      "company": "Afresh",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173953-director-of-customer-success",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T18:06:55+00:00"
+    },
+    {
+      "title": "Manager, Clinical Stewardship Operations (RN)",
+      "company": "Twin Health",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173950-manager-clinical-stewardship-operations-rn",
+      "source": "Jobicy",
+      "families": [
+        "operations"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T18:06:22+00:00"
+    },
+    {
+      "title": "Senior Executive Assistant",
+      "company": "Ensemble Health Partners",
+      "location": "",
+      "url": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-executive-assistant?utm_source=api",
+      "source": "Himalayas",
+      "families": [
+        "executive"
+      ],
+      "salary": "",
+      "posted": "1798750419"
     },
     {
       "title": "Customer Experience Manager",
@@ -133,18 +169,6 @@
       ],
       "salary": "",
       "posted": "2026-12-23T16:00:32+00:00"
-    },
-    {
-      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
-      "company": "Autexis AG",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
-      "source": "Arbeitnow",
-      "families": [
-        "ai"
-      ],
-      "salary": "",
-      "posted": ""
     }
   ],
   "sources": [
@@ -156,12 +180,12 @@
     {
       "source": "Jobicy",
       "status": "ok",
-      "matches": 2
+      "matches": 6
     },
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Remote OK",
@@ -171,7 +195,7 @@
     {
       "source": "Arbeitnow",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     }
   ],
   "scope": "Public remote listings; Ecuador eligibility unverified"
