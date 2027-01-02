@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:52:11.246732+00:00",
+  "updated_at": "2027-01-02T01:13:05.154339+00:00",
   "jobs": [
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
@@ -14,40 +14,28 @@
       "posted": "2026-12-17T08:53:56"
     },
     {
-      "title": "Lead Business Analyst – Freelance",
-      "company": "Lingaro",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/174307-lead-business-analyst-freelance",
-      "source": "Jobicy",
-      "families": [
-        "business"
-      ],
-      "salary": "",
-      "posted": "2027-01-01T15:39:11+00:00"
-    },
-    {
-      "title": "Director, Human Resources Business Partnerships",
-      "company": "CannonDesign",
+      "title": "Database Analyst, Data Operations (SQL Server)",
+      "company": "PointClickCare",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/174243-director-human-resources-business-partnerships",
+      "url": "https://jobicy.com/jobs/174415-database-analyst-data-operations-sql-server",
       "source": "Jobicy",
-      "families": [
-        "people"
-      ],
-      "salary": "",
-      "posted": "2027-01-01T14:07:16+00:00"
-    },
-    {
-      "title": "Home Services Operations Manager",
-      "company": "Welbe Health",
-      "location": "",
-      "url": "https://himalayas.app/companies/welbe-health/jobs/home-services-operations-manager?utm_source=api",
-      "source": "Himalayas",
       "families": [
         "operations"
       ],
       "salary": "",
-      "posted": "1798823017"
+      "posted": "2027-01-01T21:57:14+00:00"
+    },
+    {
+      "title": "Client Success Support Specialist II",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174343-client-success-support-specialist-ii",
+      "source": "Jobicy",
+      "families": [
+        "customer"
+      ],
+      "salary": "",
+      "posted": "2027-01-01T17:52:17+00:00"
     },
     {
       "title": "Sr. Manager, Core Operations",
@@ -161,7 +149,7 @@
     {
       "source": "Himalayas",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Remote OK",
